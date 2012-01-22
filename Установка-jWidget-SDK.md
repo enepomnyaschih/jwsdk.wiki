@@ -1,6 +1,7 @@
+
 Прошу прощения за то, что инструкция по установке такая длинная. Я попытался сделать jWidget очень гибким, из-за этого до первого запуска приходится выполнить большое множество шагов. Если вам лень читать, можете посмотреть <видеоролик>.
 
-**Замечание:** если у вас возникнут сложности в процессе установки, обратитесь к [примеру](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%9F%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9-%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-jWidget-SDK).
+**Замечание:** если у вас возникнут сложности в процессе установки, попробуйте сначала установить [пример](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%9F%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9-%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-jWidget-SDK).
 
 # 1. Подготовка к установке 
 
@@ -94,47 +95,69 @@
 
 ## 3.5. Конфигурация HTML-станиц
 
-Теперь нужно описать все веб-страницы на вашем сайте. Каждая страница описывается файлом с расширением json в папке или подпапке `jwidget/build/config/pages`. Конфигурация включает следующие поля.
+Теперь нужно описать все веб-страницы на вашем сайте. Каждая страница описывается файлом с расширением json в папке или подпапке `jwidget/build/config/pages`. Пример конфигурации:
+
+    {
+        "base": "includes/sample",
+        
+        "template": "sample",
+        
+        "title": "Sample jWidget SDK based application",
+        
+        "css": [
+            "sample/app.css"
+        ],
+        
+        "js": [
+            "sample/app",
+            "thirdparty/class.js",
+            "thirdparty/jquery.js|auto"
+        ]
+    }
+
+Конфигурация включает следующие поля.
 
 ### 3.5.1. base
 
 Здесь можно указать "базовую" конфигурацию, от которой "унаследовать" конфигурацию этой страницы. Обычно, базовые конфигурации размещаются в папке `jwidget/build/config/includes` и подключаются записью:
 
-    "base": "includes/xxxxx" // наследуемся от файла jwidget/build/config/includes/xxxxx.json
+    "base": "includes/sample" // наследуемся от файла jwidget/build/config/includes/sample.json
 
 Можно унаследоваться от другой страницы:
 
-    "base": "pages/xxxxx" // наследуемся от страницы jwidget/build/config/pages/xxxxx.json
+    "base": "pages/sample" // наследуемся от страницы jwidget/build/config/pages/sample.json
 
-Отличие includes от pages - первые не дают на выходе html-страницы, доступные по http(s).
+Отличие includes от pages - первые не дают на выходе html-страниц, доступных по http(s).
 
 ### 3.5.2. template
 
 Здесь можно указать HTML-шаблон страницы. Обычно, шаблоны указываются в базовых конфигурациях. Шаблоны лежат в папке `jwidget/build/config/templates` и выбираются записью:
 
-    "template": "xxxxx" // выбираем шаблон jwidget/build/config/templates/xxxxx.html
+    "template": "sample" // выбираем шаблон jwidget/build/config/templates/sample.html
 
 ### 3.5.3. title
 
 Здесь можно указать заголовок страницы
 
-### 3.5.4. js
+    "title": "Sample jWidget SDK based application"
 
-Здесь можно указать массив JS-файлов и JS-списков для подключения. Пример:
-
-    "js": [
-        "common/list",               // подключаем JS-список jwidget/build/config/jslists/common/list.jslist
-        "thirdparty/class.js",       // подключаем JS-файл jwidget/public/thirdparty/class.js
-        "thirdparty/jquery.js|auto"  // подключаем JS-файл jwidget/public/thirdparty/jquery.js
-            // или jquery.min.js в зависимости от того, в каком режиме производится компиляция
-    ]
-
-### 3.5.5. css
+### 3.5.4. css
 
 Здесь можно указать массив CSS-файлов для подключения. Пример:
 
     "css": [
-        "common/styles.css"          // подключаем CSS-файл jwidget/public/common/styles.css
+        "sample/app.css"             // подключаем CSS-файл jwidget/public/sample/app.css
+    ]
+
+### 3.5.5. js
+
+Здесь можно указать массив JS-файлов и JS-списков для подключения. Пример:
+
+    "js": [
+        "sample/app",                // подключаем JS-список jwidget/build/config/jslists/sample/app.jslist
+        "thirdparty/class.js",       // подключаем JS-файл jwidget/public/thirdparty/class.js
+        "thirdparty/jquery.js|auto"  // подключаем JS-файл jwidget/public/thirdparty/jquery.js
+                                     // или jquery.min.js в зависимости от того, в каком режиме производится компиляция
     ]
 
 # 4. Компиляция и запуск
@@ -152,7 +175,7 @@
 Есть два способа:
 
 * Использовать файлы веб-сервиса с расширением. Так, обычный PHP будет вполне доступен. Но с Zend Framework или Java Spring такое не пройдет, потому что запросы без указания расширения ведут в папку jwidget/public/pages ввиду логики файла .htaccess
-* Поменять файл .htaccess так, чтобы определенный префикс (скажем, /api) выполнял редирект к веб-сервису. Чтобы наладить такое поведение, нужно обладать хорошими навыками настройки Apache
+* Поменять файл `.htaccess` так, чтобы определенный префикс (скажем, /api) выполнял редирект к веб-сервису. Чтобы наладить такое поведение, нужно обладать хорошими навыками настройки Apache
 
 # 6. Комит
 
