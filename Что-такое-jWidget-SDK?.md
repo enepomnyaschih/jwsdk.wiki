@@ -39,3 +39,4 @@ _Для справки. jWidget SDK - часть более крупного п�
 * [Инструкция по установке](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-jWidget-SDK)
 * **<Документация jWidget SDK>**
 * **<Видеоруководство по миграции проекта на jWidget SDK>**
+* **<Ожидайте в следующих версиях>**
