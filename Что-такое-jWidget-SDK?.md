@@ -26,7 +26,7 @@ _Adam Wride о скорости загрузки прикладной части
 
 Если все-таки вы ни при каких условиях не можете отказаться от PHP-шаблонов, то jWidget SDK все равно может вам пригодиться в качестве удобного компрессора скриптов на базе YUICompressor. Подробнее: **<Совмещение jWidget SDK с PHP и пр. серверными генераторами HTML>**
 
-Вообще, jWidget SDK представляет собой один небольшой PHP-скрипт (компилятор), а также несколько JSON-конфигов и HTML-шаблонов. Основные идеи столь очевидны и естественны, что вы с легкостью сможете разобраться в этом небольшом количестве файлов. В этом вам поможет [инструкция по установке](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-jWidget-SDK), [пример](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%9F%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9-%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-jWidget-SDK), **<документация>** и **<видеоролик>**, в котором я рассказываю, как легко можно портировать ваше веб-приложение на jWidget SDK.
+Вообще, jWidget SDK представляет собой один небольшой PHP-скрипт (компилятор), а также несколько JSON-конфигов и HTML-шаблонов. Основные идеи столь очевидны и естественны, что вы с легкостью сможете разобраться в этом небольшом количестве файлов. В этом вам поможет [инструкция по установке](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-jWidget-SDK), [пример](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%9F%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9-%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-jWidget-SDK), [документация](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK) и **<видеоролик>**, в котором я рассказываю, как легко можно портировать ваше веб-приложение на jWidget SDK.
 
 _Для справки. jWidget SDK - часть более крупного проекта jWidget, но SDK играет в нем особую роль. Лицензия проекта - LGPL._
 
@@ -37,6 +37,6 @@ _Для справки. jWidget SDK - часть более крупного п�
 * **<Возможности jWidget SDK>**
 * [Подробный пример использования jWidget SDK](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%9F%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9-%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-jWidget-SDK)
 * [Инструкция по установке](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-jWidget-SDK)
-* **<Документация jWidget SDK>**
+* [Документация jWidget SDK](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK)
 * **<Видеоруководство по миграции проекта на jWidget SDK>**
 * **<Ожидайте в следующих версиях>**
