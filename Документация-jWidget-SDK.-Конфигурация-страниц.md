@@ -1,3 +1,7 @@
+[<< На главную](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%A7%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-jWidget-SDK%3F)
+
+[<< Документация jWidget SDK](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK)
+
 Одна из целей компиляции приложения на основе jWidget SDK - это создание HTML-файлов страниц приложения. Страницы, генерируемые jWidget SDK, доступны по URL `http://localhost/<путь_без_расширения>`. Всякий такой URL будет трактоваться первичным загрузчиком jWidget SDK как веб-страница, поэтому все файлы веб-контента (скрипты, стили, картинки) обязательно должны иметь расширение. Каждой странице соответствует файл конфигурации в папке `jwidget/build/config/pages`. В результате компиляции по каждому файлу конфигурации страницы будет создан HTML-файл в папке `jwidget/public/pages`. URL страницы соответствует пути к файлу конфигурации. Например, для создания страницы `http://localhost/sample/application` необходимо создать файл конфигурации `jwidget/build/config/pages/sample/application.json`. Для создания домашней страницы `http://localhost` необходимо создать файл `jwidget/build/config/pages/index.json`.
 
 ### Подробнее
