@@ -1,4 +1,4 @@
-&nbsp;
+Привет
 
 # jWidget SDK - мощный инструмент оптимизации загрузки JavaScript и CSS!
 
