@@ -1,3 +1,7 @@
+[<< На главную](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%A7%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-jWidget-SDK%3F)
+
+[<< Документация jWidget SDK](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK)
+
 Сразу,
 
 **Замечание:** Если вы используете PHP, JSP или иной серверный динамический генератор HTML-кода, или хотите использовать свой шаблонный движок, то вам сюда: **<Совмещение jWidget SDK с PHP и пр. серверными генераторами HTML>**.
