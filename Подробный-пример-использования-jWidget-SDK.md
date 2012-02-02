@@ -18,7 +18,7 @@
 
 Сходите на сайт <http://yuilibrary.com/download/yuicompressor/> и скачайте последнюю версию YUICompressor'а.
 
-Поместите его в `jwidget/build/yuicompressor.jar`
+Переименуйте файл `yuicompressor-x.x.x.jar` в `yuicompressor.jar` и поместите его в папку `jwidget/build`
 
 # 3. Конфигурация Apache
 
