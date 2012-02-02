@@ -77,6 +77,10 @@
 
 Этот файл - точная копия `jwidget/build/config.json.template`. Тот файл сохранен с расширением template во избежание конфликтов при обновлении версии jWidget SDK. jWidget SDK использует файл `config.json`, который с большой долей вероятности в вашем конкретном приложении будет меняться, поэтому в репозитории jwsdk вместо него лежит файл `config.json.template`.
 
+### Подробнее
+
+* [Общая конфигурация](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK.-%D0%9E%D0%B1%D1%89%D0%B0%D1%8F-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D1%8F)
+
 ## 5.2. jwidget/build/config/includes/sample.json
 
 Пример файла базовой конфигурации страниц:
@@ -96,6 +100,10 @@
         ]
     }
 
+### Подробнее
+
+* [Конфигурация страниц](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK.-%D0%9A%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86)
+
 ## 5.3. jwidget/build/config/jslists/sample-app.jslist, jwidget/build/config/jslists/sample-base.jslist
 
 Примеры JS-списков.
@@ -114,6 +122,10 @@
     sample/output/alert.js
     sample/output/console.js
     sample/output/document.js
+
+### Подробнее
+
+* [Конфигурация JS-списков](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK.-%D0%9A%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D1%8F-JS-%D1%81%D0%BF%D0%B8%D1%81%D0%BA%D0%BE%D0%B2)
 
 ## 5.4. jwidget/build/config/modes/common.json, jwidget/build/config/modes/debug.json, jwidget/build/config/modes/release.json
 
@@ -157,12 +169,16 @@
         }
     }
 
+### Подробнее
+
+* [Режимы компиляции](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK.-%D0%A0%D0%B5%D0%B6%D0%B8%D0%BC%D1%8B-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B8%D0%BB%D1%8F%D1%86%D0%B8%D0%B8)
+
 ## 5.5. jwidget/build/config/pages/sample.json
 
 Файл конфигурации страницы `http://localhost/sample`.
 
     {
-        "base": "includes/sample", // наследуемся от базового файла конфигурации "sample.json"
+        "base": "includes/sample", // наследуемся от базового файла конфигурации "sample.json", см. 5.2.
         
         "template": "sample", // выбираем HTML-шаблон "sample.html"
         
@@ -176,6 +192,10 @@
             "sample-app"  // добавляем JS-список
         ]
     }
+
+### Подробнее
+
+* [Конфигурация страниц](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK.-%D0%9A%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86)
 
 ## 5.6. jwidget/build/config/services/googleAnalytics.html
 
@@ -191,6 +211,10 @@
             var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
         })();
     </script>
+
+### Подробнее
+
+* [Конфигурация внешних сервисов](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK.-%D0%9A%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B2%D0%BD%D0%B5%D1%88%D0%BD%D0%B8%D1%85-%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81%D0%BE%D0%B2)
 
 ## 5.7. jwidget/build/config/templates/sample.html
 
@@ -236,6 +260,10 @@
         </body>
     </html>
 
+### Подробнее
+
+* [Шаблоны страниц](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK.-%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%D1%8B-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86)
+
 ## 5.8. jwidget/public/.htaccess
 
 Этот файл - точная копия `jwidget/public/.htaccess.template` (по аналогии с 5.1). Благодаря этому файлу, упрощается доступ к нашим HTML-страницам.
@@ -248,6 +276,10 @@
     
     RewriteRule ^$ /index
     RewriteRule ^([^\.]*[^/])/?$ /pages/$1.html
+
+### Подробнее
+
+* [Первичный загрузчик](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK.-%D0%9F%D0%B5%D1%80%D0%B2%D0%B8%D1%87%D0%BD%D1%8B%D0%B9-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D1%87%D0%B8%D0%BA)
 
 ## 5.9. jwidget/public/sample/app.css, jwidget/public/sample/app.js, jwidget/public/sample/base.css, jwidget/public/sample/output.js, jwidget/public/sample/output/alert.js, jwidget/public/sample/output/console.js, jwidget/public/sample/output/document.js, jwidget/public/thirdparty/jquery-1.7.1.js, jwidget/public/thirdparty/jquery-1.7.1.min.js
 
@@ -401,6 +433,10 @@
 ## 6.5. public/pages
 
 Конечный пункт процесса компиляции. Здесь вы увидите полученные на выходе HTML-страницы. Вид страницы зависит от режима компиляции. То есть в результате запуска `debug.bat` и `release.bat` в этой папке будут получаться разные HTML-файлы.
+
+### Подробнее
+
+* [Выходные файлы компиляции](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK.-%D0%92%D1%8B%D1%85%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5-%D1%84%D0%B0%D0%B9%D0%BB%D1%8B-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B8%D0%BB%D1%8F%D1%86%D0%B8%D0%B8)
 
 # 7. Заключение
 
