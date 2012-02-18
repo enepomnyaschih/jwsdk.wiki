@@ -1,5 +1,3 @@
-[<< На главную](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%A7%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-jWidget-SDK%3F)
-
 Предлагаю вашему вниманию максимально простой пример использования jWidget SDK. Демо-версия на GitHub Pages: <http://enepomnyaschih.github.com/jwsdk-sample>.
 
 # 1. Подготовка к установке 
