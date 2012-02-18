@@ -266,6 +266,23 @@
     ${sources}
         </head>
         <body>
+            <pre>
+    Copyright (C) 2012 Egor Nepomnyaschih
+
+    This program is free software: you can redistribute it and/or modify
+    it under the terms of the GNU Lesser General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    This program is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU Lesser General Public License for more details.
+
+    You should have received a copy of the GNU Lesser General Public License
+    along with this program.  If not, see &lt;http://www.gnu.org/licenses/&gt;.
+            </pre>
+            
             <form class="message-form">
                 <div>
                     <label>
@@ -285,6 +302,10 @@
                 </div>
                 <input type="submit" value="Submit"></input>
             </form>
+            
+            <hr>
+            
+            <a href="https://github.com/enepomnyaschih/jwsdk/wiki/%D0%9F%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9-%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-jWidget-SDK">Sample explaination in details</a>
     ${services}
         </body>
     </html>
