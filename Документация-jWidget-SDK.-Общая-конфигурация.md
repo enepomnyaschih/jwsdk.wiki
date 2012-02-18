@@ -1,6 +1,6 @@
 [<< Документация jWidget SDK](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK)
 
-Общая конфигурация jWidget SDK задается в файле `jwidget/build/config.json`. В репозитории `jwsdk` вместо этого файла можно найти файл `jwidget/build/config.json.template`. Это сделано во избежание конфликтов вашего репозитория с репозиторием `jwsdk`, поскольку файл общей конфигурации поддается изменению. Для того, чтобы корректно установить jWidget SDK, необходимо скопировать файл `config.json.template` в `config.json`, и произвести в нем настройку.
+Общая конфигурация jWidget SDK задается в файле `jwidget/build/config.json`.
 
 Вид файла общей конфигурации по умолчанию:
 
