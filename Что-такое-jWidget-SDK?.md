@@ -12,7 +12,7 @@
 
 > Adam Wride: jWidget FTW! _(прим. ред. For The Win)_
 
-_Adam Wride о скорости загрузки прикладной части DigMyData (http://www.digmydata.com) после внедрения jWidget SDK_
+_Adam Wride о скорости загрузки **прикладной части** (т.е. все что после логина) DigMyData (http://www.digmydata.com) после внедрения jWidget SDK_
 
 ***
 
