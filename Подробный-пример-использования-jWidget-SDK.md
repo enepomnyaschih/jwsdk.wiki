@@ -16,6 +16,8 @@
 
 Скачайте и распакуйте последнюю версию примера со страницы GitHub: <https://github.com/enepomnyaschih/jwsdk-sample/tags>. Должна получиться папка `jwidget`.
 
+Если вы умеете работать с Git, то можно выкачать копию проекта <https://github.com/enepomnyaschih/jwsdk-sample>.
+
 ## 2.2. YUICompressor
 
 Сходите на сайт <http://yuilibrary.com/download/yuicompressor/> и скачайте последнюю версию YUICompressor'а.
@@ -50,8 +52,10 @@
 
 # 5. Исходные коды примера
 
-Если вы выкачаете исходный код примера с помощью Git и вызовете команды
+Если вы выкачаете исходный код примера и решите посмотреть разницу с репозиторием jWidget SDK:
 
+    cd jwsdksample
+    git clone git://github.com/enepomnyaschih/jwsdk-sample.git .
     git remote add jwsdk git://github.com/enepomnyaschih/jwsdk.git
     git fetch jwsdk
     git diff jwsdk/master --name-only
