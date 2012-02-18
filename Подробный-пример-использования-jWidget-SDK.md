@@ -60,18 +60,15 @@
 
 то увидите все файлы, относящиеся именно к данному примеру. Приведу их список:
 
-    jwidget/build/config.json
     jwidget/build/config/includes/sample.json
     jwidget/build/config/jslists/sample-app.jslist
     jwidget/build/config/jslists/sample-base.jslist
     jwidget/build/config/modes/common.json
-    jwidget/build/config/modes/debug.json
     jwidget/build/config/modes/release.json
     jwidget/build/config/pages/index.json
     jwidget/build/config/pages/sample.json
     jwidget/build/config/services/googleAnalytics.html
     jwidget/build/config/templates/sample.html
-    jwidget/public/.htaccess
     jwidget/public/sample/app.css
     jwidget/public/sample/app.js
     jwidget/public/sample/base.css
@@ -84,15 +81,7 @@
 
 Рассмотрим их по очереди.
 
-## 5.1. jwidget/build/config.json
-
-Этот файл - точная копия `jwidget/build/config.json.template`. Тот файл сохранен с расширением template во избежание конфликтов при обновлении версии jWidget SDK. jWidget SDK использует файл `config.json`, который с большой долей вероятности в вашем конкретном приложении будет меняться, поэтому в репозитории jwsdk вместо него лежит файл `config.json.template`.
-
-### Подробнее
-
-* [Общая конфигурация](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK.-%D0%9E%D0%B1%D1%89%D0%B0%D1%8F-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D1%8F)
-
-## 5.2. jwidget/build/config/includes/sample.json
+## 5.1. jwidget/build/config/includes/sample.json
 
 Пример файла базовой конфигурации страниц:
 
@@ -115,17 +104,17 @@
 
 * [Конфигурация страниц](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK.-%D0%9A%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86)
 
-## 5.3. jwidget/build/config/jslists/sample-app.jslist, jwidget/build/config/jslists/sample-base.jslist
+## 5.2. jwidget/build/config/jslists/sample-app.jslist, jwidget/build/config/jslists/sample-base.jslist
 
 Примеры JS-списков.
 
-### 5.3.1. sample-app.jslist
+### 5.2.1. sample-app.jslist
 
 Предполагается, что эти скрипты будут подключены к странице `http://localhost/sample`
 
     sample/app.js
 
-### 5.3.2. sample-base.jslist
+### 5.2.2. sample-base.jslist
 
 Предполагается, что эти скрипты будут подключены ко всем страницам.
 
@@ -138,11 +127,11 @@
 
 * [Конфигурация JS-списков](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK.-%D0%9A%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D1%8F-JS-%D1%81%D0%BF%D0%B8%D1%81%D0%BA%D0%BE%D0%B2)
 
-## 5.4. jwidget/build/config/modes/common.json, jwidget/build/config/modes/debug.json, jwidget/build/config/modes/release.json
+## 5.3. jwidget/build/config/modes/common.json, jwidget/build/config/modes/release.json
 
-Эти файлы получены копированием папки `modes.template` в `modes` (по аналогии с 5.1). Здесь описываются внешние сервисы и параметры для подстановки в HTML-шаблон. В эти файлы внесены некоторые изменения.
+Здесь описываются внешние сервисы и параметры для подстановки в HTML-шаблон. В эти файлы внесены некоторые изменения.
 
-### 5.4.1. common.json
+### 5.3.1. common.json
 
 Общие параметры для обоих режимов компиляции.
 
@@ -155,19 +144,7 @@
         }
     }
 
-### 5.4.2. debug.json
-
-Параметры для отладочного режима компиляции. Здесь без изменений.
-
-    {
-        "services": {
-        },
-        
-        "custom": {
-        }
-    }
-
-### 5.4.3. release.json
+### 5.3.2. release.json
 
 Параметры для релизного режима компиляции.
 
@@ -184,11 +161,11 @@
 
 * [Режимы компиляции](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK.-%D0%A0%D0%B5%D0%B6%D0%B8%D0%BC%D1%8B-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B8%D0%BB%D1%8F%D1%86%D0%B8%D0%B8)
 
-## 5.5. jwidget/build/config/pages/index.json, jwidget/build/config/pages/sample.json
+## 5.4. jwidget/build/config/pages/index.json, jwidget/build/config/pages/sample.json
 
 Файлы конфигурации страниц.
 
-### 5.5.1. index.json
+### 5.4.1. index.json
 
 Файл конфигурации страницы `http://localhost`. Эта страница просто осуществляет перенаправление на страницу `http://localhost/sample`.
 
@@ -200,12 +177,12 @@
         }
     }
 
-### 5.5.2. sample.json
+### 5.4.2. sample.json
 
 Файл конфигурации страницы `http://localhost/sample`.
 
     {
-        "base": "includes/sample", // наследуемся от базового файла конфигурации "sample.json", см. 5.2.
+        "base": "includes/sample", // наследуемся от базового файла конфигурации "sample.json", см. 5.1.
         
         "template": "sample", // выбираем HTML-шаблон "sample.html"
         
@@ -224,7 +201,7 @@
 
 * [Конфигурация страниц](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK.-%D0%9A%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86)
 
-## 5.6. jwidget/build/config/services/googleAnalytics.html
+## 5.5. jwidget/build/config/services/googleAnalytics.html
 
 Файл для подключения внешнего сервиса Google Analytics. Этот скрипт будет добавлен в конец тега `<body>` при релизной компиляции.
 
@@ -243,14 +220,14 @@
 
 * [Конфигурация внешних сервисов](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK.-%D0%9A%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B2%D0%BD%D0%B5%D1%88%D0%BD%D0%B8%D1%85-%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81%D0%BE%D0%B2)
 
-## 5.7. jwidget/build/config/templates/sample.html
+## 5.6. jwidget/build/config/templates/sample.html
 
 Файл HTML-шаблона, используемого нашими страницами. В шаблоне присутствуют следующие переменные:
 
-* ${xUaCompatible} - custom-переменная, объявленная в файле `jwidget/build/config/modes/common.json` (см. 5.4.1)
-* ${title} - специальная переменная: заголовок, объявленный в конфигурации страницы (см. 5.5)
-* ${sources} - специальная переменная: список тегов `<link>` и `<script>` для подключения всех CSS и JS файлов, объявленных в конфигурации страницы (см. 5.2 и 5.5)
-* ${services} - специальная переменная: скрипты внешних сервисов, объявленных в конфигурациях режима компиляции и страницы (см. 5.4.3)
+* ${xUaCompatible} - custom-переменная, объявленная в файле `jwidget/build/config/modes/common.json` (см. 5.3.1)
+* ${title} - специальная переменная: заголовок, объявленный в конфигурации страницы (см. 5.4.2)
+* ${sources} - специальная переменная: список тегов `<link>` и `<script>` для подключения всех CSS и JS файлов, объявленных в конфигурации страницы (см. 5.1 и 5.4.2)
+* ${services} - специальная переменная: скрипты внешних сервисов, объявленных в конфигурациях режима компиляции и страницы (см. 5.3.2)
 
 Содержимое файла:
 
@@ -312,30 +289,13 @@
 
 * [Шаблоны страниц](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK.-%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%D1%8B-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86)
 
-## 5.8. jwidget/public/.htaccess
-
-Этот файл - точная копия `jwidget/public/.htaccess.template` (по аналогии с 5.1). Благодаря этому файлу, упрощается доступ к нашим HTML-страницам.
-
-Вместо `http://localhost/pages/sample.html` мы вводим `http://localhost/sample`.
-
-Содержимое файла может быть понятно только мастерам конфигурации Apache. Его помог для меня составить [Иван Сунгуров](https://github.com/isungurov), за что ему спасибо:
-
-    RewriteEngine On
-    
-    RewriteRule ^$ /index
-    RewriteRule ^([^\.]*[^/])/?$ /pages/$1.html
-
-### Подробнее
-
-* [Первичный загрузчик](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK.-%D0%9F%D0%B5%D1%80%D0%B2%D0%B8%D1%87%D0%BD%D1%8B%D0%B9-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D1%87%D0%B8%D0%BA)
-
-## 5.9. jwidget/public/sample/app.css, jwidget/public/sample/app.js, jwidget/public/sample/base.css, jwidget/public/sample/output.js, jwidget/public/sample/output/alert.js, jwidget/public/sample/output/console.js, jwidget/public/sample/output/document.js, jwidget/public/thirdparty/jquery-1.7.1.js, jwidget/public/thirdparty/jquery-1.7.1.min.js
+## 5.7. jwidget/public/sample/app.css, jwidget/public/sample/app.js, jwidget/public/sample/base.css, jwidget/public/sample/output.js, jwidget/public/sample/output/alert.js, jwidget/public/sample/output/console.js, jwidget/public/sample/output/document.js, jwidget/public/thirdparty/jquery-1.7.1.js, jwidget/public/thirdparty/jquery-1.7.1.min.js
 
 Веб-контент, исходные файлы проекта.
 
-### 5.9.1. jwidget/public/sample/app.css
+### 5.7.1. jwidget/public/sample/app.css
 
-Эти стили будут подключены к странице `http://localhost/sample` (см. 5.5).
+Эти стили будут подключены к странице `http://localhost/sample` (см. 5.4.2).
 
     .message-form > div > label > span
     {
@@ -353,9 +313,9 @@
         width: 204px;
     }
 
-### 5.9.2. jwidget/public/sample/app.js
+### 5.7.2. jwidget/public/sample/app.js
 
-Этот скрипт будет подключен к странице `http://localhost/sample` (см. 5.3.1 и 5.5). Здесь выполняется инициализация приложения.
+Этот скрипт будет подключен к странице `http://localhost/sample` (см. 5.2.1 и 5.4.2). Здесь выполняется инициализация приложения.
 
     /*
         Поскольку страница унаследована от jwidget/build/config/includes/sample.json,
@@ -385,9 +345,9 @@
         jQuery(".message-text").focus();
     });
 
-### 5.9.3. jwidget/public/sample/base.css
+### 5.7.3. jwidget/public/sample/base.css
 
-Эти стили будут подключены ко всем страницам (см. 5.2).
+Эти стили будут подключены ко всем страницам (см. 5.1).
 
     .message
     {
@@ -396,9 +356,9 @@
         font-weight: bold;
     }
 
-### 5.9.4. jwidget/public/sample/output.js
+### 5.7.4. jwidget/public/sample/output.js
 
-Этот скрипт будет подключен ко всем страницам (см. 5.2 и 5.3.2).
+Этот скрипт будет подключен ко всем страницам (см. 5.1 и 5.2.2).
 
     /*
         Мы создали файл лишь для того, чтобы объявить пространство имен.
@@ -408,9 +368,9 @@
     
     var Output = {};
 
-### 5.9.5. jwidget/public/sample/output/alert.js
+### 5.7.5. jwidget/public/sample/output/alert.js
 
-Этот скрипт будет подключен ко всем страницам (см. 5.2 и 5.3.2).
+Этот скрипт будет подключен ко всем страницам (см. 5.1 и 5.2.2).
 
     /*
         В соответствии с jwidget/build/config/jslists/sample-base.jslist,
@@ -422,9 +382,9 @@
         alert(message);
     };
 
-### 5.9.6. jwidget/public/sample/output/console.js
+### 5.7.6. jwidget/public/sample/output/console.js
 
-Этот скрипт будет подключен ко всем страницам (см. 5.2 и 5.3.2).
+Этот скрипт будет подключен ко всем страницам (см. 5.1 и 5.2.2).
 
     Output.console = function(message) {
         // В старых браузерах не существует объекта console
@@ -432,9 +392,9 @@
             console.log(message);
     }
 
-### 5.9.7. jwidget/public/sample/output/document.js
+### 5.7.7. jwidget/public/sample/output/document.js
 
-Этот скрипт будет подключен ко всем страницам (см. 5.2 и 5.3.2).
+Этот скрипт будет подключен ко всем страницам (см. 5.1 и 5.2.2).
 
     Output.document = function(message) {
         /*
@@ -445,9 +405,9 @@
         jQuery(document.body).append('<div class="message">' + message + '</div>');
     }
 
-### 5.9.8. jwidget/public/thirdparty/jquery-1.7.1.js, jwidget/public/thirdparty/jquery-1.7.1.min.js
+### 5.7.8. jwidget/public/thirdparty/jquery-1.7.1.js, jwidget/public/thirdparty/jquery-1.7.1.min.js
 
-Обе версии файла jQuery
+Обе версии файла jQuery.
 
 # 6. Что еще мы можем увидеть в результате компиляции?
 
