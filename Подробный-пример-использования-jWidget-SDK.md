@@ -69,6 +69,7 @@
     jwidget/build/config/modes/common.json
     jwidget/build/config/modes/debug.json
     jwidget/build/config/modes/release.json
+    jwidget/build/config/pages/index.json
     jwidget/build/config/pages/sample.json
     jwidget/build/config/services/googleAnalytics.html
     jwidget/build/config/templates/sample.html
@@ -185,7 +186,23 @@
 
 * [Режимы компиляции](https://github.com/enepomnyaschih/jwsdk/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-jWidget-SDK.-%D0%A0%D0%B5%D0%B6%D0%B8%D0%BC%D1%8B-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B8%D0%BB%D1%8F%D1%86%D0%B8%D0%B8)
 
-## 5.5. jwidget/build/config/pages/sample.json
+## 5.5. jwidget/build/config/pages/index.json, jwidget/build/config/pages/sample.json
+
+Файлы конфигурации страниц.
+
+### 5.5.1. index.json
+
+Файл конфигурации страницы `http://localhost`. Эта страница просто осуществляет перенаправление на страницу `http://localhost/sample`.
+
+    {
+        "base": "includes/redirect",
+        
+        "custom": {
+            "redirect": "/sample"
+        }
+    }
+
+### 5.5.2. sample.json
 
 Файл конфигурации страницы `http://localhost/sample`.
 
