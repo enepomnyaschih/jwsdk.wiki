@@ -19,6 +19,8 @@ jWidget SDK поддерживает замечательную возможно
             alert("Hello world!");
         });
         
+        renderTo.append(el);
+        
         return {
             show: function()
             {
@@ -60,6 +62,8 @@ jWidget SDK поддерживает замечательную возможно
             event.preventDefault();
             alert("Hello world!");
         });
+        
+        renderTo.append(el);
         
         return {
             show: function()
