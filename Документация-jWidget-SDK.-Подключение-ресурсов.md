@@ -167,7 +167,7 @@ jWidget SDK предлагает иное решение поставленно�
     cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id
     est laborum.
 
-**Результат компиляции `build/resource.txt.js`**
+**Результат компиляции build/resource.txt.js**
 
     <имя_переменной> = 'Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod\n\
     tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim\n\
@@ -190,7 +190,7 @@ JSON-ресурс.
         "age"  : 28
     }
 
-**Результат компиляции `build/resource.json.js`**
+**Результат компиляции build/resource.json.js**
 
     <имя_переменной> = {
         "name" : "Vasya Pupkin",
@@ -209,7 +209,7 @@ HTML-ресурс.
         <a href="#" class="myapp-component-hello">Click me!</a>
     </div>
 
-**Результат компиляции `build/resource.html.js`**
+**Результат компиляции build/resource.html.js**
 
     <имя_переменной> = '<div class="myapp-component"><a href="#" class="myapp-component-hello">Click me!</a></div>';
 
@@ -227,7 +227,7 @@ HTML-шаблон компонента [`JW.UI.Component`](https://github.com/en
         <a href="#" class="myapp-component-hello">Click me!</a>
     </div>
 
-**Результат компиляции `build/resource.jw.html.js`**
+**Результат компиляции build/resource.jw.html.js**
 
     JW.UI.template(<имя_компонента>, { <имя_шаблона>: '<div class="myapp-component"><a href="#" class="myapp-component-hello">Click me!</a></div>' });
 
