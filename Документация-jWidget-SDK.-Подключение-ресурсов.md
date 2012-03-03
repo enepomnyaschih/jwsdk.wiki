@@ -10,8 +10,6 @@ jWidget SDK поддерживает замечательную возможно
 
     MyApp.Component = function(renderTo)
     {
-        renderTo = jQuery(renderTo);
-        
         var el = jQuery(MyApp.Component.template);
         
         el.find(".myapp-component-hello").click(function(event) {
@@ -19,19 +17,7 @@ jWidget SDK поддерживает замечательную возможно
             alert("Hello world!");
         });
         
-        renderTo.append(el);
-        
-        return {
-            show: function()
-            {
-                this.el.show();
-            },
-            
-            hide: function()
-            {
-                this.el.hide();
-            }
-        };
+        jQuery(renderTo).append(el);
     }
     
     MyApp.Component.template =
@@ -54,8 +40,6 @@ jWidget SDK поддерживает замечательную возможно
 
     MyApp.Component = function(renderTo)
     {
-        renderTo = jQuery(renderTo);
-        
         var el = jQuery(MyApp.Component.template);
         
         el.find(".myapp-component-hello").click(function(event) {
@@ -63,19 +47,7 @@ jWidget SDK поддерживает замечательную возможно
             alert("Hello world!");
         });
         
-        renderTo.append(el);
-        
-        return {
-            show: function()
-            {
-                this.el.show();
-            },
-            
-            hide: function()
-            {
-                this.el.hide();
-            }
-        };
+        jQuery(renderTo).append(el);
     }
 
 **component.html**
