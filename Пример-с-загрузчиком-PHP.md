@@ -102,7 +102,7 @@
 
 ## 5.2. application/index.php
 
-Домашняя страница <http://localhost/>. Производит перенаправление на страницу <http://localhost/sample/>. То же самое можно сделать с помощью Apache RewriteRule, но такой способ проще.
+Домашняя страница <http://localhost/>. Производит перенаправление на страницу <http://localhost/sample.php>. То же самое можно сделать с помощью Apache RewriteRule, но такой способ проще.
 
     <!DOCTYPE html>
     <html lang="en">
@@ -189,7 +189,7 @@
 
 ### 5.4.1. application/public/sample/app.js
 
-Этот скрипт будет подключен к странице <http://localhost/sample/>. Здесь выполняется инициализация приложения.
+Этот скрипт будет подключен к странице <http://localhost/sample.php>. Здесь выполняется инициализация приложения.
 
     /*
         Пакет "sample" зависит от пакетов jQuery и "sample/output".
@@ -270,7 +270,7 @@
 
 ### 5.4.6. application/public/sample/styles.css
 
-Эти стили будут подключены к странице <http://localhost/sample/>.
+Эти стили будут подключены к странице <http://localhost/sample.php>.
 
     .message
     {
@@ -312,7 +312,7 @@
 
 ### 5.6.1. sample.json
 
-Основной пакет страницы <http://localhost/sample/>
+Основной пакет страницы <http://localhost/sample.php>
 
     {
         "requires" : [
@@ -365,7 +365,7 @@
 
 ## 5.7. jwidget/build/config/pages/sample.json
 
-Файл конфигурации страницы <http://localhost/sample/>.
+Файл конфигурации страницы <http://localhost/sample.php>.
 
     {
         "template" : "sources",
