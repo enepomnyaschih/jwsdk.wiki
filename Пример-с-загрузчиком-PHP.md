@@ -189,7 +189,7 @@
 
 ### 5.4.1. application/public/sample/app.js
 
-Этот скрипт будет подключен к странице `http://localhost/sample`. Здесь выполняется инициализация приложения.
+Этот скрипт будет подключен к странице <http://localhost/sample/>. Здесь выполняется инициализация приложения.
 
     /*
         Пакет "sample" зависит от пакетов jQuery и "sample/output".
@@ -270,7 +270,7 @@
 
 ### 5.4.6. application/public/sample/styles.css
 
-Эти стили будут подключены к странице `http://localhost/sample/`.
+Эти стили будут подключены к странице <http://localhost/sample/>.
 
     .message
     {
@@ -312,7 +312,7 @@
 
 ### 5.6.1. sample.json
 
-Основной пакет страницы `http://localhost/sample/`
+Основной пакет страницы <http://localhost/sample/>
 
     {
         "requires" : [
