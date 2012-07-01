@@ -38,6 +38,8 @@
         ...
     }, null, this);
 
+или
+
     JWSDK.loadPackage("thirdparty/jquery.js|auto", function() {
         ...
     }, null, this);
