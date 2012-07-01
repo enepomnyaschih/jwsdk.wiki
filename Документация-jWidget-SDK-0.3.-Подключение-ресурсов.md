@@ -263,7 +263,7 @@ HTML-ресурс.
         "template" : "<имя_шаблона>"
     }
 
-HTML-шаблон компонента [`JW.UI.Component`](https://github.com/enepomnyaschih/jwui/blob/master/jwidget/public/ui/component.js), совместимый с фреймворком [jWidget UI](https://github.com/enepomnyaschih/jwui).
+HTML-шаблон компонента [`JW.UI.Component`](https://github.com/enepomnyaschih/jwui/wiki/JW.UI.Component), совместимый с фреймворком [jWidget UI](https://github.com/enepomnyaschih/jwui).
 
 Имя шаблона по умолчанию равно `main` (основной шаблон `JW.UI.Component`).
 
