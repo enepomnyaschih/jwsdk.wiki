@@ -95,7 +95,7 @@
     html
     public/build
 
-**jwidget/.gitignore, удалены строки**
+**jwidget/.gitignore, удалены строки:**
 
     public/build
     public/pages
