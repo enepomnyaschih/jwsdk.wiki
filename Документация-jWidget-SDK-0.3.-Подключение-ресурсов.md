@@ -250,6 +250,8 @@ HTML-ресурс.
 
 ### jw.html
 
+HTML-шаблон компонента [`JW.UI.Component`](https://github.com/enepomnyaschih/jwui/wiki/JW.UI.Component), совместимый с фреймворком [jWidget UI](https://github.com/enepomnyaschih/jwui).
+
 **Подключение строкой**
 
     "<путь>.jw.html : <имя_компонента>[, <имя_шаблона>]"
@@ -262,8 +264,6 @@ HTML-ресурс.
         "class"    : "<имя_компонента>",
         "template" : "<имя_шаблона>"
     }
-
-HTML-шаблон компонента [`JW.UI.Component`](https://github.com/enepomnyaschih/jwui/wiki/JW.UI.Component), совместимый с фреймворком [jWidget UI](https://github.com/enepomnyaschih/jwui).
 
 Имя шаблона по умолчанию равно `main` (основной шаблон `JW.UI.Component`).
 
