@@ -60,7 +60,7 @@
     git fetch jwsdk
     git diff jwsdk/master --name-only
 
-то увидите все файлы, относящиеся именно к данному примеру. Приведу их список:
+Вы увидите все файлы, относящиеся именно к данному примеру. Приведу их список:
 
     application/.gitignore
     application/public/index.php
