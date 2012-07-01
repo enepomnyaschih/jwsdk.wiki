@@ -218,10 +218,7 @@ JSON-ресурс.
 
 **Результат компиляции build/resource.json.js**
 
-    <имя_переменной> = {
-        "name" : "Vasya Pupkin",
-        "age"  : 28
-    };
+    <имя_переменной> = {"name":"Vasya Pupkin","age":28};
 
 ### html
 
