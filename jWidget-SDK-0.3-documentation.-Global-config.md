@@ -19,7 +19,7 @@ Default global config file contents:
         "dynamicLoader" : false
     }
 
-Global config should not be changed usually. All parameters are required. There are no other parameters. Standard comments like `// ...` and `/* ... */` are allowed to use in global config file.
+Global config should not be changed usually. All parameters are required. There is no other parameters. Standard comments like `// ...` and `/* ... */` are allowed to use in global config file.
 
 Global config file encoding is UTF-8.
 
