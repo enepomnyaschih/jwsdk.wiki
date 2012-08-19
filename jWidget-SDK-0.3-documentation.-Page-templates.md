@@ -151,7 +151,7 @@ This feature can help to add some meta information and attach external services 
 
 ## base
 
-Base templateОсновной шаблон, подходящий для большинства страниц, разработанных по архитектуре JS + AJAX. Формат документа - HTML5. Перечислены основные метатеги, задан заголовок страницы и встроены скрипты. Тэг `<body>` пуст. Требуется только одна пользовательская переменная `title`. В шаблоне обозначены места, куда вы могли бы добавить свою метаинформацию и внешние сервисы для подключения в релизном режиме сборки.
+Base template which fits for the majority of pages developed by JS + AJAX architecture. Document format is HTML5. Main meta tags are enumerated, page title is defined and scripts are inserted. Tag `<body>` is empty. Only one custom variable `title` required. The places for your meta information and external services are highlighted in the template, so they will exist only in release mode.
 
     <!DOCTYPE html>
     <html lang="en">
@@ -176,7 +176,7 @@ Base templateОсновной шаблон, подходящий для боль
 
 ## redirect
 
-Шаблон для страницы автоматического перенаправления на заданный URL. Для работы требуется только одна пользовательская переменная `redirect`. Поскольку шаблон опирается на JavaScript, для оптимизации сайта вместо этого более предпочтительно пользоваться перенаправлениями веб-сервера (например, Apache rewrite rules).
+Template for automatic redirection to specified URL. Only one custom variable `redirect` required. Since template is based on JavaScript, we recommend to use native web server redirections for better performance instead of this template (for instance, Apache rewrite rules).
 
     <!DOCTYPE html>
     <html lang="en">
@@ -194,14 +194,14 @@ Base templateОсновной шаблон, подходящий для боль
 
 ## sources
 
-Выходной HTML-файл будет содержать только фрагмент HTML-кода для подключения JS и CSS-файлов данной страницы. Этот шаблон очень удобно использовать в том случае, если вы отказываетесь от первичного загрузчика jWidget SDK в пользу серверных динамических шаблонных генераторов HTML. Так выглядит этот шаблон:
+Output HTML-file will contain only HTML-fragment for attachment of JS and CSS files on this page. This template is useful if you refuse native jWidget SDK bootstrap in order to use server-side dynamic HTML generator like PHP or JSP. Template contents:
 
     ${sources}
 
-### Подробнее
+### More
 
-* [Установка jWidget SDK без первичного загрузчика](Установка-jWidget-SDK-без-первичного-загрузчика)
+* [jWidget SDK setup without native bootstrap](jWidget-SDK-setup-without-native-bootstrap)
 
-# Заключение
+# Conclusion
 
-HTML-шаблоны jWidget SDK очень просты и не поддерживают продвинутых возможностей современных HTML-шаблонных движков, потому что сложная серверная генерация HTML не является задачей jWidget SDK. В современном веб-программировании все большую популярность приобретает архитектура JS + AJAX + WebService, которая предполагает полную динамическую генерацию HTML-содержимого страницы на стороне клиента. В большинстве случаев, для такой архитектуры шаблона `base` вполне достаточно: раздел `<head>` включает основные заголовки страницы, а `<body>` либо пуст, либо содержит простые скрипты внешних сервисов.
+jWidget SDK HTML-templates are very simple and don't support any advanced features of modern HTML-templating engines, because complex server-side HTML generation is not a main goal of jWidget SDK. In modern web programming, architecture JS + AJAX + WebService is becoming more popular, and it suggests complete dynamic generation of page HTML content on client side. In most cases, `base` template is enough for this architecture: `<head>` section includes the most common page headers, and `<body>` is either empty or contains simple scripts of external services.
