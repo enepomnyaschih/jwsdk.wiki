@@ -61,7 +61,7 @@
 
 Обязательный строковый параметр. Задает путь к папке веб-контента относительно текущей директории (`jwidget/build`). Играет следующую роль:
 
-* Пути к исходным CSS и JS-файлам в JS-списках и конфигурации страниц задаются относительно `publicPath`
+* Пути к исходным CSS и JS-файлам в пакетах задаются относительно `publicPath`
 * Параметры общей конфигурации `buildUrl` и `pagesUrl` задаются относительно `publicPath`
 
 ## buildUrl
@@ -118,9 +118,9 @@
 
 Пути к файлам прописаны относительно директории веб-контента (`publicPath`). Тогда в результате компиляции выходной HTML-файл будет содержать следующий фрагмент:
 
-    <link rel="stylesheet" type="text/css" href="/jwidget/thirdparty/jquery-ui.css" />
-    <script type="text/javascript" charset="utf-8" src="/jwidget/thirdparty/jquery-ui.js"></script>
-    <script type="text/javascript" charset="utf-8" src="/jwidget/myapp/app.js"></script>
+    <link rel="stylesheet" type="text/css" href="/jwidget/thirdparty/jquery-ui.css?timestamp=1234567890" />
+    <script type="text/javascript" charset="utf-8" src="/jwidget/thirdparty/jquery-ui.js?timestamp=1234567890"></script>
+    <script type="text/javascript" charset="utf-8" src="/jwidget/myapp/app.js?timestamp=1234567890"></script>
 
 ### Подробнее
 
