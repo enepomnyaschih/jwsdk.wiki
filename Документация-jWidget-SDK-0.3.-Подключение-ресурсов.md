@@ -86,7 +86,7 @@ jWidget SDK предлагает иное решение поставленно�
         ]
     }
 
-Вот и все! Теперь при компиляции программы в отладочном режиме будет автоматически создан следующий файл:
+Вот и все! Теперь при компиляции программы будет автоматически создан следующий файл:
 
 **jwidget/public/build/resources/component.html.js**
 
@@ -102,7 +102,7 @@ jWidget SDK предлагает иное решение поставленно�
     <script type="text/javascript" charset="utf-8" src="/application.js?timestamp=123456789"></script>
     ...
 
-Более того, при компиляции в релизном режиме сгенерированный файл будет объединен с другими скриптами в соответствующем JS-списке и сжат в MIN.JS-файл:
+Более того, при компиляции в релизном режиме сгенерированный файл будет объединен с другими скриптами в соответствующем пакете и сжат в MIN.JS-файл:
 
 **jwidget/public/pages/application.html (релизная версия)**
 
@@ -250,18 +250,18 @@ HTML-ресурс.
 
 ### jw.html
 
-HTML-шаблон компонента [`JW.UI.Component`](https://github.com/enepomnyaschih/jwui/wiki/JW.UI.Component), совместимый с фреймворком [jWidget UI](https://github.com/enepomnyaschih/jwui).
+HTML-шаблон компонента [`JW.UI.Component`](https://github.com/enepomnyaschih/jwui/wiki/JW.UI.Component), совместимый с фреймворком [jWidget UI](https://github.com/enepomnyaschih/jwui/wiki).
 
 **Подключение строкой**
 
-    "<путь>.jw.html : <имя_компонента>[, <имя_шаблона>]"
+    "<путь>.jw.html : <класс_компонента>[, <имя_шаблона>]"
 
 **Подключение через JSON**
 
     {
         "path"     : "<путь>",
         "type"     : "jw.html",
-        "class"    : "<имя_компонента>",
+        "class"    : "<класс_компонента>",
         "template" : "<имя_шаблона>"
     }
 
