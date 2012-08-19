@@ -1,0 +1,61 @@
+** Existing solutions
+
+At this point, there are three ways to structurize your JavaScript.
+
+*** 1. Try dynamic JavaScript loading
+
+I mean the engines like this [[https://github.com/gaperton/include.js]]. The idea is to decorate your JS-code special way to define all required JS-files and resources to make this JS-file work correctly.
+
+The problem of JS-files attachment is resolved particularly, since we have an "include" syntax. Also, we have a way to extract all HTML-templates into separate files. Nevertheless I don't see a way to fix browser cache problem, and also code compression will be really painful issue. Moreover, we are forced to decorate our code correcly, inserting special declarations in file beginning and pushing your code inside special functions. And the most important: dynamic loading will slow down your application loading sensitively on initialization.
+
+*** 2. Try Sencha SDK
+
+I'm talking about this project [[http://www.sencha.com/products/sdk-tools]]. This is an evolution of dynamic script loading idea. Your code is loaded dynamically in debug version. You must run a special compiler to deploy a release version of your application. The compiler will compress all JS-files and will perform other magical optimizations to create a single HTML-file which will have all scripts attached statically. We'll get a very compact and quick version of application in result.
+
+I fill like the developers of this projects are aiming correct target. In my opinion, this approach is optimal. If implemented correctly, it will fix all issus. Nevertheless I could find several disadvantages in this specific implementation (Sencha SDK) of this approach. First, it is impossible to extract resources into separate files: includes' tree is restricted by JS-files only. Second, release compilation doesn't append timestamps to the attachment URLs, so browser cache problems are expected. Third, SDK combines all JS files into one heap and compress to a common app-all.js files. That's bad if you have multiple pages in your project - the common code will be copied into every app-all.js files, so every page will be loaded from scratch, although common scripts could be cached on previous page. Fourth, this implementation is closely bound with ExtJS: you must decorate your JS-files correctly by ExtJS specification to make things work.
+
+*** 3. Implement smart JS and CSS attachment in PHP/JSP
+
+I don't know any popular implementations of this approach, but I guess that the approach itself is very popular. I observed its usage on several projects, and found out that every project implemented its own engine for JS and CSS attachment. The idea is to call a function like "addJs(url)" instead of straightforward "script" tag output. The command will output "script" tag with correct URL and timestamp. More complex implementations will offer "addJsList(listName)" function to attach a range of the scripts. These scripts are attached as is in debug version, but release version attempts to find a MIN.JS-file which contains these scripts merged and compressed. Even more implementations provide "addHtmlTemplate" function and so on.
+
+This approach resolves all issues but has several disadvantages. First, I don't know any popular frameworks which implement this approach. If they are, then they are bound with a single technology only: PHP, Java or ASP.Net. It is impossible to implement a universal framework in this approach. Second, this will work pretty slowly, because this is dynamic HTML generation, and it can not be cached by browser. Third, we must compress JS-lists manually.
+
+** Problem solution with jWidget SDK
+
+I decided to find own approach to resolve JS building problem. I tried to take the best sides of all existing approaches and get something simple, but very effective, universal and flexible. Here I created jWidget SDK.
+
+SDK is a PHP-script, which builds JavaScript-application based on several rules. It completes next tasks:
+
+First, JS-files are merged by groups and compressed, so we'll get a small number of MIN.JS-files in output.
+Second, HTML-files are created by templates. The create files have all neccessary JS and CSS files in their "<head>" section, and attachments have correct timestamps appended.
+SDK can be executed in two modes. Debug mode completes only second task: links page HTML-files. Release mode completes both tasks, so we'll find compressed MIN.JS-files and linked HTML-files after build.
+
+Ideally, the entire client must be implemented in JavaScript, server must provide a web service to return neccessary data, and they interact via AJAX-requests. Many web-developers (for example, ExtJS masters) are convinced that this approach provides an optimal flexibility and convenience of project development. The SDK offers an ".htaccess" file for such projects, which provides a convenient bootstrap. But you can use SDK on other projects, for instance, as a [[https://github.com/enepomnyaschih/jwsdk/wiki/jWidget-SDK-setup-without-bootstrap][convenient code compressor]].
+
+** Comparison grid
+
+- + Allows
+- - Denies
+- ? Allows particularly or depends on specific implementation
+
+|Approach|Dynamic script loading|Sencha SDK|PHP/JSP-template|jWidget SDK|
+|------+------------------------------+----------+---------------+-----------|
+|Universalism| + | + | - | + |
+|Debug and release modes| - | + | ? | + |
+|JS/CSS grouping by packages| - | - | ? | + |
+|HTML caching| + | + | - | + |
+|JS/CSS caching| + | ? | + | + |
+|Cache management| - | - | + | + |
+|JS/CSS framework independency| - | - | + | + |
+|Client and server independency| + | + | - | + |
+|JavaScript file dependencies| + | + | ? | - [[https://github.com/enepomnyaschih/jwsdk/wiki/%D0%9E%D0%B6%D0%B8%D0%B4%D0%B0%D0%B9%D1%82%D0%B5-%D0%B2-%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B8%D1%85-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F%D1%85][(ожидается)]] |
+|Package dependencies| - | - | ? | + |
+|JS/CSS meta tags support| - | + | ? | - [[https://github.com/enepomnyaschih/jwsdk/wiki/%D0%9E%D0%B6%D0%B8%D0%B4%D0%B0%D0%B9%D1%82%D0%B5-%D0%B2-%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B8%D1%85-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F%D1%85][(ожидается)]]|
+|JSON/HTML/TXT resources attachment| + | - | ? | + |
+
+* What's next:
+
+- [[https://github.com/enepomnyaschih/jwsdk/wiki/Samples][Samples]]
+- [[https://github.com/enepomnyaschih/jwsdk/wiki/jWidget-SDK-setup][Setup instruction]]
+- [[https://github.com/enepomnyaschih/jwsdk/wiki/jWidget-SDK-0.3][Documentation]]
+- [[https://github.com/enepomnyaschih/jwsdk/wiki/Next-versions-predictions][Next versions predictions]]
