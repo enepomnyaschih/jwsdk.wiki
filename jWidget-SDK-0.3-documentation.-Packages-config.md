@@ -12,7 +12,7 @@ If a package is attached to a page, then it will be expanded to a range of `<scr
         ...
     }
 
-Package configuration files are located in folder `jwidget/build/config/packages`, they are UTF-8 encoded and have `json` extension. There are no any package config files in standard jWidget SDK download, so you must create them from scratch. Here is a sample package config:
+Package configuration files are located in folder `jwidget/build/config/packages`, they are UTF-8 encoded and have `json` extension. There are no any package config files in standard jWidget SDK download, so you must create them from scratch based on documentation and samples. Here is a sample package config:
 
     {
         // Dependencies that must be attached to a page before this package
