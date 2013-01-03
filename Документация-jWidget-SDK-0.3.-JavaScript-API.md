@@ -4,5 +4,5 @@ jWidget SDK имеет свой JavaScript API. Он реализован в ф�
 
 **Замечание:** В результате включения параметра `dynamicLoader` физический размер всех пакетов и страниц немного увеличится.
 
-- [`JWSDK.loadPackage`](JWSDK.loadPackage)
-- [`JWSDK.getTimestamp`](JWSDK.getTimestamp)
+- [`JWSDK.loadPackage`](ru-JWSDK.loadPackage)
+- [`JWSDK.getTimestamp`](ru-JWSDK.getTimestamp)

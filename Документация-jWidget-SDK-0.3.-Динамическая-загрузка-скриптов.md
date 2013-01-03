@@ -31,7 +31,7 @@
         ...
     }
 
-Теперь мы можем воспользоваться методом [`JWSDK.loadPackage`](JWSDK.loadPackage), чтобы динамически загрузить любой из этих пакетов:
+Теперь мы можем воспользоваться методом [`JWSDK.loadPackage`](ru-JWSDK.loadPackage), чтобы динамически загрузить любой из этих пакетов:
 
     JWSDK.loadPackage("dynamic", function() {
         // Эта функция будет запущена после загрузки пакета
@@ -60,7 +60,7 @@
         ...
     }
 
-Далее, дату модификации этого файла можно получить в формате Unix Timestamp вызовом метода [`JWSDK.getTimestamp`](JWSDK.getTimestamp):
+Далее, дату модификации этого файла можно получить в формате Unix Timestamp вызовом метода [`JWSDK.getTimestamp`](ru-JWSDK.getTimestamp):
 
     var resourceName = "application/videoPlayer.swf";
     var url = "/" + resourceName + "?_dc=" + JWSDK.getTimestamp(resourceName);

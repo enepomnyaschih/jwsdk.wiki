@@ -31,7 +31,7 @@ If you would like to load some third party library like jQuery dynamically, you 
         ...
     }
 
-Now we can use [`JWSDK.loadPackage`](JWSDK.loadPackage) method to load any of those packages dynamically:
+Now we can use [`JWSDK.loadPackage`](en-JWSDK.loadPackage) method to load any of those packages dynamically:
 
     JWSDK.loadPackage("dynamic", function() {
         // This function will be run as soon as package is loaded
@@ -60,7 +60,7 @@ You are able to retrieve last modification date for any resource in document roo
         ...
     }
 
-Further, file modification date can be retrieved in Unix Timestamp format by [`JWSDK.getTimestamp`](JWSDK.getTimestamp) method call:
+Further, file modification date can be retrieved in Unix Timestamp format by [`JWSDK.getTimestamp`](en-JWSDK.getTimestamp) method call:
 
     var resourceName = "application/videoPlayer.swf";
     var url = "/" + resourceName + "?_dc=" + JWSDK.getTimestamp(resourceName);
