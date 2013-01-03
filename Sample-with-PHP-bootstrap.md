@@ -373,50 +373,50 @@ Several application classes are extracted into this package. It is dependent on 
         "package"  : "sample"
     }
 
-Since we refuse native jWidget SDK bootstrap, let's select `sources` template for all pages (see [jWidget SDK setup without native bootstrap](jWidget-SDK-setup-without-native-bootstrap)). Это значит, что на выходе мы получим не полноценную страницу, а лишь HTML-фрагмент для подключения стилей и скриптов.
+Since we refuse native jWidget SDK bootstrap, let's select `sources` template for all pages (see [jWidget SDK setup without native bootstrap](jWidget-SDK-setup-without-native-bootstrap)). It means that we'll get and HTML-fragment for stylesheets and scripts attachment in output instead of fully-functional HTML page.
 
-Для данной страницы выбран корневой пакет скриптов/стилей `sample`.
+We've selected `sample` root package for this page.
 
-### Подробнее
+### More
 
-* [Конфигурация страниц](Документация-jWidget-SDK-0.3.-Конфигурация-страниц)
+* [Pages config](jWidget-SDK-0.3-documentation.-Pages-config)
 
 ## 5.8. jwidget/public
 
-Папка `jwidget/public` удалена, поскольку веб-контент мы решили хранить в папке `application/public`.
+`jwidget/public` folder is deleted because we've decided to store web content in `application/public` folder.
 
-# 6. Что еще мы можем увидеть в результате компиляции?
+# 6. What else can we find upon compilation?
 
-Все файлы и папки, перечисленные в этом пункте, создаются автоматически в процессе сборки приложения и включены в `application/.gitignore` и `jwidget/.gitignore`.
+All files and folders listed in this paragraph are created automatically during application build. They are included into `application/.gitignore` and `jwidget/.gitignore`.
 
 ## 6.1. jwidget/build/build.log, build/yui.log
 
-Логи компиляции. В первый лог дублируются сообщения, выводимые в консоль. Здесь вы можете найти даты компиляции, информацию о ходе компиляции, а также сообщения обо всех возникавших ошибках. Во второй лог попадают ошибки YUICompressor'а. Если такая ошибка произойдет, вы увидите ссылку сюда в основном логе.
+Build logs. All console messages are duplicated into first log. You can find build dates, build progress info and all occured errors. Second log contains errors thrown by YUICompressor. If such error will occur, you'll find a reference to this log in main one.
 
 ## 6.2. jwidget/build/temp/buildcache.json
 
-Сюда jWidget SDK сохраняет информацию о последней релизной сборке. Благодаря этому пакет не сжимается второй раз, если в нем не было никаких изменений.
+jWidget SDK stores info about last release build here. It helps jWidget SDK to distinguish packages which weren't changed after last build, so they don't require a rebuild.
 
 ## 6.3. jwidget/build/temp/merge
 
-Вспомогательная папка. Здесь создаются промежуточные файлы релизной сборки. Каждый такой файл - это объединение всех исходных скриптов соответствующего пакета. Эти файлы впоследствии подвергаются сжатию YUICompressor'ом.
+Temporary folder. Intermediate files are created here during release build. Every such file is a union of source files of corresponding package. These files are compressed by YUICompressor upon creation.
 
-## 6.4. application/public/build/packages
+## 6.4. public/build/packages
 
-Здесь создаются сжатые скрипты и стили пакетов. После релизной сборки вы найдете здесь несколько маленьких файлов: `sample.min.css`, `sample.min.js` и `sample/output.min.js`.
+The compressed scripts and stylesheets of the [package](jWidget-SDK-0.3-documentation.-Packages-config) are created here. You'll find next small files here after release build: `sample.min.css`, `sample.min.js` and `sample/output.min.js`.
 
-## 6.5. application/html
+## 6.5. public/pages
 
-Конечный пункт процесса компиляции. Здесь вы найдете полученные на выходе HTML-фрагменты для подключения стилей/скриптов. Объем фрагмента зависит от режима компиляции. То есть в результате запуска `debug.bat` и `release.bat` в этой папке будут получаться разные HTML-файлы.
+Final destination of compilation process. You'll find output HTML fragments here. Fragment size is dependent on compilation mode. It means that different HTML files will appear here in result of `debug.bat` and `release.bat` run.
 
-### Подробнее
+### More
 
-* [Выходные файлы компиляции](Документация-jWidget-SDK-0.3.-Выходные-файлы-компиляции)
+* [Compilation output files](jWidget-SDK-0.3-documentation.-Compilation-output-files)
 
-# 7. Заключение
+# 7. Conclusion
 
-В данном примере я попытался максимально подробно показать, как легко и эффективно jWidget SDK совмещается с серверными генераторами HTML, такими как PHP, JSP, ASP.Net и пр. Попробуйте создать свой проект по аналогии!
+I've tried to describe how easy and effective can jWidget SDK be combined with server-side HTML generators like PHP, JSP, ASP.Net etc. Try to create your own project similarly!
 
-# Далее:
+# Next
 
-[Установка jWidget SDK без первичного загрузчика](Установка-jWidget-SDK-без-первичного-загрузчика)
+[jWidget SDK setup without native bootstrap](jWidget-SDK-setup-without-native-bootstrap)
