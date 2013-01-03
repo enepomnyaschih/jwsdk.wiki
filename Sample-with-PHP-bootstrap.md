@@ -373,7 +373,7 @@ Several application classes are extracted into this package. It is dependent on 
         "package"  : "sample"
     }
 
-Since we refuse native jWidget SDK bootstrap, let's select `sources` template for all pages (see [Установка jWidget SDK без первичного загрузчика](Установка-jWidget-SDK-без-первичного-загрузчика)). Это значит, что на выходе мы получим не полноценную страницу, а лишь HTML-фрагмент для подключения стилей и скриптов.
+Since we refuse native jWidget SDK bootstrap, let's select `sources` template for all pages (see [jWidget SDK setup without native bootstrap](jWidget-SDK-setup-without-native-bootstrap)). Это значит, что на выходе мы получим не полноценную страницу, а лишь HTML-фрагмент для подключения стилей и скриптов.
 
 Для данной страницы выбран корневой пакет скриптов/стилей `sample`.
 
