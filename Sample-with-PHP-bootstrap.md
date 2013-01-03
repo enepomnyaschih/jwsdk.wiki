@@ -122,7 +122,7 @@ Home page <http://localhost/>. Redirects user to <http://localhost/sample.php> p
 
 Main application page. PHP based HTML template.
 
-Pay attention to `<?php include '../html/sample.html'; ?>` fragment - this is exactly a binding point between PHP and jWidget SDK. All other page appearance is left for developer to change. You are able to parse request parameters here, check authorization, execute database requests etc. Just don't type '<link>' and '<script>' tags explicitly to attach stylesheets and scripts - leave this work for jWidget SDK.
+Pay attention to `<?php include '../html/sample.html'; ?>` fragment - this is exactly a binding point between PHP and jWidget SDK. All other page appearance is left for developer to change. You are able to parse request parameters here, check authorization, execute database requests etc. Just don't type `<link>` and `<script>` tags explicitly to attach stylesheets and scripts - leave this work for jWidget SDK.
 
     <!DOCTYPE html>
     <html lang="en">
