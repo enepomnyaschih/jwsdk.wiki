@@ -1,4 +1,4 @@
 ----
 
-# [English](en)
-# [Русский](ru)
+# [English](wiki/en)
+# [Русский](wiki/ru)
