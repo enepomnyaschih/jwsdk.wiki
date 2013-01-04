@@ -1,4 +1,4 @@
-This sample is preceded by [jWidget SDK setup instruction without native bootstrap](jWidget-SDK-setup-without-native-bootstrap). It describes how can you bind jWidget SDK with any server-side HTML generator like PHP without big effort.
+﻿This sample is preceded by [jWidget SDK setup instruction without native bootstrap](jWidget-SDK-setup-without-native-bootstrap). It describes how can you bind jWidget SDK with any server-side HTML generator like PHP without big effort.
 
 Since this sample requires PHP, its demo-version doesn't exist on GitHub Pages.
 

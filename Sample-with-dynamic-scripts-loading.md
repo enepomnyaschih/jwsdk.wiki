@@ -1,4 +1,4 @@
-This sample will show how can dynamic script loading be involved into jWidget SDK based project. We recommend to take a look at [sample with native bootstrap](Sample-with-native-bootstrap) first because current sample is presented as that one's continue.
+﻿This sample will show how can dynamic script loading be involved into jWidget SDK based project. We recommend to take a look at [sample with native bootstrap](Sample-with-native-bootstrap) first because current sample is presented as that one's continue.
 
 Main data input form is loaded statically in this sample, but output strategies (`alert`, `console`, `document`) are loaded dynamically right after "Submit" button click. Only one output strategy which is selected by user will be loaded. All output strategies are dependent on common base `sample/output`, so it will be loaded dynamically right before specific output strategy loading.
 

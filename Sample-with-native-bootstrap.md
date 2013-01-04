@@ -1,4 +1,4 @@
-This is a base sample of the simplest jWidget SDK based application.
+п»їThis is a base sample of the simplest jWidget SDK based application.
 
 [Demo on GitHub Pages](http://enepomnyaschih.github.com/jwsdk-sample)
 
@@ -160,7 +160,7 @@ HTML-template file used by the page. File contents:
             
             <ul>
             <li><a href="https://github.com/enepomnyaschih/jwsdk/wiki/Sample-with-native-bootstrap">Sample explaination in details</a></li>
-            <li><a href="https://github.com/enepomnyaschih/jwsdk/wiki/Пример-с-первичным-загрузчиком">Описание примера в деталях</a></li>
+            <li><a href="https://github.com/enepomnyaschih/jwsdk/wiki/РџСЂРёРјРµСЂ-СЃ-РїРµСЂРІРёС‡РЅС‹Рј-Р·Р°РіСЂСѓР·С‡РёРєРѕРј">РћРїРёСЃР°РЅРёРµ РїСЂРёРјРµСЂР° РІ РґРµС‚Р°Р»СЏС…</a></li>
             </ul>
         </body>
     </html>
