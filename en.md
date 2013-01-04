@@ -27,13 +27,17 @@ Now, you can build your application via command line.
 
 *Debug version building*
 
-    php build.php debug
+    debug.bat
+
+    ./debug.sh
 
 You'll get fully-functional web application in result of debug version building. The application will be based on source JS and CSS files, so you'll be able to debug it.
 
 *Release version building*
 
-    php build.php release
+    release.bat
+
+    ./release.sh
 
 You'll get the same web application in result of release version building. The differenceis that your application will be based on merged and compressed JS and CSS-files variation, so your application will experience the best loading and running performance.
 
