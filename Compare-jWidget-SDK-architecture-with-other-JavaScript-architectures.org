@@ -57,5 +57,5 @@ Ideally, the entire client must be implemented in JavaScript, server must provid
 
 - [[https://github.com/enepomnyaschih/jwsdk/wiki/Samples][Samples]]
 - [[https://github.com/enepomnyaschih/jwsdk/wiki/jWidget-SDK-setup][Setup instruction]]
-- [[https://github.com/enepomnyaschih/jwsdk/wiki/jWidget-SDK-0.3][Documentation]]
+- [[https://github.com/enepomnyaschih/jwsdk/wiki/jWidget-SDK-0.3-documentation][Documentation]]
 - [[https://github.com/enepomnyaschih/jwsdk/wiki/Next-versions-predictions][Next versions predictions]]
