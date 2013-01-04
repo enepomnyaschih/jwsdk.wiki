@@ -8,7 +8,7 @@ Main data input form is loaded statically in this sample, but output strategies 
 
 # 1. Download sample
 
-You can download the sample from [Downloads](https://github.com/enepomnyaschih/jwsdk-dynamic/downloads) page (Button "Download as zip").
+You can download the sample from [GitHub](https://github.com/enepomnyaschih/jwsdk-dynamic) page (Button "ZIP").
 
 Extract the archive into arbitrary folder on your disk.
 

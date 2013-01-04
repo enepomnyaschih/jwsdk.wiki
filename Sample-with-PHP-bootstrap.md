@@ -6,7 +6,7 @@ Since this sample requires PHP, its demo-version doesn't exist on GitHub Pages.
 
 # 1. Download sample
 
-You can download the sample from [Downloads](https://github.com/enepomnyaschih/jwsdk-servlet/downloads) page (Button "Download as zip").
+You can download the sample from [GitHub](https://github.com/enepomnyaschih/jwsdk-servlet) page (Button "ZIP").
 
 Extract the archive into arbitrary folder on your disk.
 

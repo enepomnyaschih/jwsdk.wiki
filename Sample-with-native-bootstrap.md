@@ -6,7 +6,7 @@ This is a base sample of the simplest jWidget SDK based application.
 
 # 1. Download sample
 
-You can download the sample from [Downloads](https://github.com/enepomnyaschih/jwsdk-sample/downloads) page (Button "Download as zip").
+You can download the sample from [GitHub](https://github.com/enepomnyaschih/jwsdk-sample) page (Button "ZIP").
 
 Extract the archive into arbitrary folder on your disk.
 

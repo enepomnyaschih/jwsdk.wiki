@@ -6,7 +6,7 @@
 
 # 1. Скачать пример
 
-Пример можно скачать со страницы [Downloads](https://github.com/enepomnyaschih/jwsdk-servlet/downloads) (Кнопка "Download as zip").
+Пример можно скачать со страницы [GitHub](https://github.com/enepomnyaschih/jwsdk-servlet) (Кнопка "ZIP").
 
 Распакуйте архив в произвольную папку на диске.
 

@@ -9,7 +9,7 @@ The next programs are neccessary to setup jWidget SDK:
 
 # 2. Download jWidget SDK
 
-You can download the last version of jWidget SDK from the page [Downloads](https://github.com/enepomnyaschih/jwsdk/downloads) ("Download as zip" button).
+You can download the last version of jWidget SDK from [GitHub](https://github.com/enepomnyaschih/jwsdk) ("ZIP" button).
 
 Extract the archive into arbitrary folder on your disk.
 

@@ -9,7 +9,7 @@
 
 # 2. Скачать jWidget SDK
 
-Последнюю версию jWidget SDK можно скачать на странице [Downloads](https://github.com/enepomnyaschih/jwsdk/downloads) (Кнопка "Download as zip").
+Последнюю версию jWidget SDK можно скачать на странице [GitHub](https://github.com/enepomnyaschih/jwsdk) (Кнопка "ZIP").
 
 Распакуйте архив в произвольную папку на диске.
 
