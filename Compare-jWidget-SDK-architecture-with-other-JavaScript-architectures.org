@@ -30,7 +30,7 @@ First, JS-files are merged by groups and compressed, so we'll get a small number
 Second, HTML-files are created by templates. The create files have all neccessary JS and CSS files in their "<head>" section, and attachments have correct timestamps appended.
 SDK can be executed in two modes. Debug mode completes only second task: links page HTML-files. Release mode completes both tasks, so we'll find compressed MIN.JS-files and linked HTML-files after build.
 
-Ideally, the entire client must be implemented in JavaScript, server must provide a web service to return neccessary data, and they interact via AJAX-requests. Many web-developers (for example, ExtJS masters) are convinced that this approach provides an optimal flexibility and convenience of project development. The SDK offers an ".htaccess" file for such projects, which provides a convenient bootstrap. But you can use SDK on other projects, for instance, as a [[https://github.com/enepomnyaschih/jwsdk/wiki/jWidget-SDK-setup-without-bootstrap][convenient code compressor]].
+Ideally, the entire client must be implemented in JavaScript, server must provide a web service to return neccessary data, and they interact via AJAX-requests. Many web-developers (for example, ExtJS masters) are convinced that this approach provides an optimal flexibility and convenience of project development. The SDK offers an ".htaccess" file for such projects, which provides a convenient bootstrap. But you can use SDK on other projects, for instance, as a [[https://github.com/enepomnyaschih/jwsdk/wiki/jWidget-SDK-setup-without-native-bootstrap][convenient code compressor]].
 
 ** Comparison grid
 
