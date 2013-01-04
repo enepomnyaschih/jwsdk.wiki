@@ -229,7 +229,7 @@ These stylesheet is attached to <http://localhost/> page.
         width: 204px;
     }
 
-### 5.3.7. public/thirdparty/jquery-1.7.1.js, public/thirdparty/jquery-1.7.1.min.js
+### 5.3.7. public/thirdparty/jquery-1.7.1.js (min.js)
 
 Both jQuery file versions.
 
