@@ -8,7 +8,7 @@ Apparently, jWidget SDK is purposed to optimize web-application pages loading pe
 * All scripts and stylesheets are cached on the client
 * All scripts and stylesheets are compressed
 
-jWidget SDK is based on both methods, and it results is great performance improvement. Developer just needs to configure jWidget SDK correctly.
+jWidget SDK is based on both methods, and it results in great performance improvement. Developer just needs to configure jWidget SDK correctly.
 
 So, if you would like your page to be cached correctly, they must be stored on the server as plain HTML files (see condition 1).
 
