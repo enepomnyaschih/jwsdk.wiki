@@ -57,5 +57,5 @@ SDK запускается в нескольких режимах. Отладо�
 
 - [[https://github.com/enepomnyaschih/jwsdk/wiki/Примеры][Примеры]]
 - [[https://github.com/enepomnyaschih/jwsdk/wiki/Установка-jWidget-SDK][Инструкция по установке]]
-- [[https://github.com/enepomnyaschih/jwsdk/wiki/Документация-jWidget-SDK-0.3][Документация jWidget SDK]]
+- [[https://github.com/enepomnyaschih/jwsdk/wiki/Документация-jWidget-SDK-0.4][Документация jWidget SDK]]
 - [[https://github.com/enepomnyaschih/jwsdk/wiki/Ожидайте-в-следующих-версиях][Ожидайте в следующих версиях]]

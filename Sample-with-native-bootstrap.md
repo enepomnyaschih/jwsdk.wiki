@@ -4,88 +4,34 @@ This is a base sample of the simplest jWidget SDK based application.
 
 [jWidget SDK setup with native bootstrap](jWidget-SDK-setup-with-native-bootstrap)
 
-# 1. Prerequisites
-
-The next programs are neccessary to run this sample:
-
-* JRE 7+
-* Apache 2.2+
-* PHP 5.2.9+
-
-# 2. Download sample
-
-## 2.1. As Git remote repository
-
-If you work with Git, it will be convenient for you to download sample sources as remote repository:
-
-    mkdir sample
-    cd sample
-    git clone git://github.com/enepomnyaschih/jwsdk-sample.git .
-
-## 2.2. Download link
+# 1. Download sample
 
 You can download the sample from [Downloads](https://github.com/enepomnyaschih/jwsdk-sample/downloads) page (Button "Download as zip").
 
-## 3. Apache configuration
+Extract the archive into arbitrary folder on your disk.
 
-If you have nice Apache configuration skill, then you must enable `mod_rewrite`, specify document root and allow `.htaccess` overrides. You'll be able to modify `.htaccess` file later to override routing rules.
+# 2. Setup jWidget SDK
 
-If previous paragraph is a real mess for you, I'll try to describe it in details. I'm able to configure Apache on Windows only, and here is the instruction:
+You must setup jWidget SDK by instructions:
 
-1. Open folder `C:/Program Files/Apache Software Foundation/Apache2.2/conf` (default Apache setup folder)
-1. Open file `httpd.conf` in any text editor (for instance, Notepad++)
-1. Find line `#LoadModule rewrite_module modules/mod_rewrite.so` - delete the `#` at the left
-1. Find line `DocumentRoot "some path"` - replace with `DocumentRoot "<path_to_repository>/jwidget/public"`
-1. Find line `<Directory "some path">` - replace with `<Directory "<path_to_repository>/jwidget/public">`
-1. In the same `<Directory>` fragment fine line `AllowOverride None` - replace with `AllowOverride All`
-1. Save file
-1. Click Apache icon in system tray once by left mouse button and select Apache 2.2 -> Restart
-1. Verify configuration in your browser. For instance, file `jwsdk.js` must be accessible by link <http://localhost/jwsdk.js>
+1. [jWidget SDK setup](jWidget-SDK-setup) (only steps 1, 2 and 3)
+1. [jWidget SDK setup with native bootstrap](jWidget-SDK-setup-with-native-bootstrap) (only steps 5.2 and 6)
 
-# 4. Build and run
+# 3. Run
 
-Build the project from command line in `jwidget/build` directory.
+Try link <http://localhost/> in your browser and you'll see a web page with a form.
 
-Run script `debug.bat`/`debug.sh`/`php build.php debug` to build debug version.
+# 4. Sample description
 
-Run script `release.bat`/`release.sh`/`php build.php release` to build release version.
+The project is created by template `project_template` in jWidget SDK folder. Let's review all project differences from this template there.
 
-Next, try link <http://localhost/> in your browser and you'll see a web page with a form.
-
-# 5. Sample description
-
-If you've downloaded the sample via Git, then it is easy to view all its differencies compared to jWidget SDK itself:
-
-    cd sample
-    git remote add jwsdk git://github.com/enepomnyaschih/jwsdk.git
-    git fetch jwsdk
-    git diff jwsdk/master --name-only
-
-You'll see all files related to this specific sample. Here is their list:
-
-    jwidget/build/config/packages/sample.json
-    jwidget/build/config/packages/sample/output.json
-    jwidget/build/config/pages/index.json
-    jwidget/build/config/pages/sample.json
-    jwidget/build/config/templates/sample.html
-    jwidget/public/sample/app.js
-    jwidget/public/sample/output.js
-    jwidget/public/sample/output/alert.js
-    jwidget/public/sample/output/console.js
-    jwidget/public/sample/output/document.js
-    jwidget/public/sample/styles.css
-    jwidget/public/thirdparty/jquery-1.7.1.js
-    jwidget/public/thirdparty/jquery-1.7.1.min.js
-
-Let's review them one by one.
-
-## 5.1. jwidget/build/config/packages/sample.json, jwidget/build/config/packages/sample/output.json
+## 4.1. jwsdk-config/packages/sample.json, jwsdk-config/packages/sample/output.json
 
 Package configs.
 
-### 5.1.1. sample.json
+### 4.1.1. sample.json
 
-Main package of <http://localhost/sample/> page.
+Main package of <http://localhost/> page.
 
     {
         "requires" : [
@@ -105,17 +51,17 @@ Main package of <http://localhost/sample/> page.
         "thirdparty/jquery.js|auto", // Attach thirdparty/jquery.js in debug version or thirdparty/jquery.min.js
                                      // in release version
         
-        "sample/output"              // Attach package jwidget/build/config/packages/sample/output.json
+        "sample/output"              // Attach package jwsdk-config/packages/sample/output.json
     ]
 
 "resources" array contains list of all resources included into this package. JS and CSS are listed here.
 
     "resources" : [
-        "sample/styles.css", // Include stylesheet jwidget/public/sample/styles.css
-        "sample/app.js"      // Include script file jwidget/public/sample/app.js
+        "sample/styles.css", // Include stylesheet public/sample/styles.css
+        "sample/app.js"      // Include script file public/sample/app.js
     ]
 
-### 5.1.2. sample/output.json
+### 4.1.2. sample/output.json
 
 Several application classes are extracted into this package. It depends on jQuery too, but don't worry - jWidget SDK won't attach in to a page twice.
 
@@ -134,24 +80,11 @@ Several application classes are extracted into this package. It depends on jQuer
 
 ### More
 
-* [Packages config](jWidget-SDK-0.3-documentation.-Packages-config)
+* [Packages config](jWidget-SDK-0.4-documentation.-Packages-config)
 
-## 5.2. jwidget/build/config/pages/index.json, jwidget/build/config/pages/sample.json
+## 4.2. jwsdk-config/pages/index.json
 
-Page config files.
-
-### 5.2.1. index.json
-
-Homepage <http://localhost/> configuration file. Thanks to native `redirect` template of jWidget SDK this page will just redirect user to a page <http://localhost/sample/>.
-
-    {
-        "template" : "redirect", // Page template
-        "redirect" : "/sample"   // Redirection destination
-    }
-
-### 5.2.2. sample.json
-
-<http://localhost/sample/> page config file.
+Homepage <http://localhost/> configuration file.
 
     {
         "template" : "sample",
@@ -163,11 +96,11 @@ Homepage <http://localhost/> configuration file. Thanks to native `redirect` tem
 
 ### More
 
-* [Pages config](jWidget-SDK-0.3-documentation.-Pages-config)
+* [Pages config](jWidget-SDK-0.4-documentation.-Pages-config)
 
-## 5.3. jwidget/build/config/templates/sample.html
+## 4.3. jwsdk-config/templates/sample.html
 
-HTML-template file used by <http://localhost/sample/> page. File contents:
+HTML-template file used by the page. File contents:
 
     <!DOCTYPE html>
     <html lang="en">
@@ -179,7 +112,7 @@ HTML-template file used by <http://localhost/sample/> page. File contents:
         </head>
         <body>
             <pre>
-    Copyright (C) 2012 Egor Nepomnyaschih
+    Copyright (C) 2013 Egor Nepomnyaschih
 
     This program is free software: you can redistribute it and/or modify
     it under the terms of the GNU Lesser General Public License as published by
@@ -225,7 +158,10 @@ HTML-template file used by <http://localhost/sample/> page. File contents:
             
             <hr>
             
-            <a href="https://github.com/enepomnyaschih/jwsdk/wiki/Sample-with-native-bootstrap">Sample explaination in details</a>
+            <ul>
+            <li><a href="https://github.com/enepomnyaschih/jwsdk/wiki/Sample-with-native-bootstrap">Sample explaination in details</a></li>
+            <li><a href="https://github.com/enepomnyaschih/jwsdk/wiki/Пример-с-первичным-загрузчиком">Описание примера в деталях</a></li>
+            </ul>
         </body>
     </html>
 
@@ -248,24 +184,24 @@ Also, next special tags are used for selective compilation:
 
 ### More
 
-* [Page templates](jWidget-SDK-0.3-documentation.-Page-templates)
+* [Page templates](jWidget-SDK-0.4-documentation.-Page-templates)
 
-## 5.4. Files in jwidget/public folder
+## 4.4. Files in public folder
 
 Web content, project source files.
 
-    jwidget/public/sample/app.js
-    jwidget/public/sample/output.js
-    jwidget/public/sample/output/alert.js
-    jwidget/public/sample/output/console.js
-    jwidget/public/sample/output/document.js
-    jwidget/public/sample/styles.css
-    jwidget/public/thirdparty/jquery-1.7.1.js
-    jwidget/public/thirdparty/jquery-1.7.1.min.js
+    public/sample/app.js
+    public/sample/output.js
+    public/sample/output/alert.js
+    public/sample/output/console.js
+    public/sample/output/document.js
+    public/sample/styles.css
+    public/thirdparty/jquery-1.7.1.js
+    public/thirdparty/jquery-1.7.1.min.js
 
-### 5.4.1. jwidget/public/sample/app.js
+### 4.4.1. public/sample/app.js
 
-This script will be attached to a page <http://localhost/sample/>. Application initialization is performed here.
+This script will be attached to a page <http://localhost/>. Application initialization is performed here.
 
     /*
         "sample" package requires jQuery and "sample/output" packages.
@@ -274,7 +210,7 @@ This script will be attached to a page <http://localhost/sample/>. Application i
     
     jQuery(function() {
         /*
-            Since we use jwidget/build/config/templates/sample.html page template,
+            Since we use jwsdk-config/templates/sample.html page template,
             form for message entering exists already, we just need to show it and
             attach submit handler.
         */
@@ -295,7 +231,7 @@ This script will be attached to a page <http://localhost/sample/>. Application i
         jQuery(".message-text").focus();
     });
 
-### 5.4.2. jwidget/public/sample/output.js
+### 4.4.2. public/sample/output.js
 
 This script is defined in the very beginning of `sample/output` package and aimed just to define a namespace.
 
@@ -307,12 +243,12 @@ This script is defined in the very beginning of `sample/output` package and aime
     
     var Output = {};
 
-### 5.4.3. jwidget/public/sample/output/alert.js
+### 4.4.3. public/sample/output/alert.js
 
 First message output way.
 
     /*
-        According to jwidget/build/config/packages/sample/output.json
+        According to jwsdk-config/packages/sample/output.json
         "Output" namespace exists already, so we just add an item here.
     */
     
@@ -320,7 +256,7 @@ First message output way.
         alert(message);
     };
 
-### 5.4.4. jwidget/public/sample/output/console.js
+### 4.4.4. public/sample/output/console.js
 
 Second message output way.
 
@@ -330,7 +266,7 @@ Second message output way.
             console.log(message);
     }
 
-### 5.4.5. jwidget/public/sample/output/document.js
+### 4.4.5. public/sample/output/document.js
 
 Third message output way.
 
@@ -342,9 +278,9 @@ Third message output way.
         jQuery(document.body).append('<div class="message">' + message + '</div>');
     }
 
-### 5.4.6. jwidget/public/sample/styles.css
+### 4.4.6. public/sample/styles.css
 
-These stylesheet is attached to <http://localhost/sample/> page.
+These stylesheet is attached to <http://localhost/> page.
 
     .message
     {
@@ -369,39 +305,39 @@ These stylesheet is attached to <http://localhost/sample/> page.
         width: 204px;
     }
 
-### 5.4.7. jwidget/public/thirdparty/jquery-1.7.1.js, jwidget/public/thirdparty/jquery-1.7.1.min.js
+### 4.4.7. public/thirdparty/jquery-1.7.1.js, public/thirdparty/jquery-1.7.1.min.js
 
 Both jQuery file versions.
 
-# 6. What else can we find in result of project build?
+# 5. What else can we find in result of project build?
 
 All files and folders listed here are created in process of application build automatically and they are defined in `.gitignore` file.
 
-## 6.1. build/build.log, build/yui.log
+## 5.1. build/build.log, build/yui.log
 
 Compilation logs. First log replicates all messages printed into console. You'll find here compilation dates, info about compilation process and messages about all occured errors. Second log contains last errors of YUICompressor. If YUICompressor will run into any errors, you'll see a link to this log in main build log.
 
-## 6.2. build/temp/buildcache.json
+## 5.2. build/temp/buildcache.json
 
 jWidget SDK stores info about last release build here. The main purpose of this file is to prevent excessive package rebuilding if this package wasn't modified since last release build.
 
-## 6.3. build/temp/merge
+## 5.3. build/temp/merge
 
-Temporary folder. Intermediate files of release build are created here. These files are made as merged versions of all source files in corresponding [package](jWidget-SDK-0.3-documentation.-Packages-config). These files will be compressed by YUICompressor later.
+Temporary folder. Intermediate files of release build are created here. These files are made as merged versions of all source files in corresponding [package](jWidget-SDK-0.4-documentation.-Packages-config). These files will be compressed by YUICompressor later.
 
-## 6.4. public/build/packages
+## 5.4. public/build/packages
 
-The compressed scripts and stylesheets of the [package](jWidget-SDK-0.3-documentation.-Packages-config) are created here. You'll find next small files here after release build: `sample.min.css`, `sample.min.js` and `sample/output.min.js`.
+The compressed scripts and stylesheets of the [package](jWidget-SDK-0.4-documentation.-Packages-config) are created here. You'll find next small files here after release build: `sample.min.css`, `sample.min.js` and `sample/output.min.js`.
 
-## 6.5. public/pages
+## 5.5. public/pages
 
-Final destination of compilation process. You'll find output [HTML pages](jWidget-SDK-0.3-documentation.-Pages-config) here. Page size is dependent on compilation mode. It means that different HTML files will appear here in result of `debug.bat` and `release.bat` run.
+Final destination of compilation process. You'll find output [HTML pages](jWidget-SDK-0.4-documentation.-Pages-config) here. Page size is dependent on compilation mode. It means that different HTML files will appear here in result of `debug.bat` and `release.bat` run.
 
 ### More
 
-* [Compilation output files](jWidget-SDK-0.3-documentation.-Compilation-output-files)
+* [Compilation output files](jWidget-SDK-0.4-documentation.-Compilation-output-files)
 
-# 7. Conclusion
+# 6. Conclusion
 
 I've tried to describe the main details of jWidget SDK based application in this sample. Try to create your own project similarly!
 

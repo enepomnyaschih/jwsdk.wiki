@@ -4,125 +4,56 @@ Since this sample requires PHP, its demo-version doesn't exist on GitHub Pages.
 
 [jWidget SDK setup without native bootstrap](jWidget-SDK-setup-without-native-bootstrap)
 
-# 1. Prerequisites
-
-The next programs are neccessary to run this sample:
-
-* JRE 7+
-* Apache 2.2+
-* PHP 5.2.9+
-
-# 2. Download sample
-
-## 2.1. As Git remote repository
-
-If you work with Git, it will be convenient for you to download sample sources as remote repository:
-
-    mkdir sample
-    cd sample
-    git clone git://github.com/enepomnyaschih/jwsdk-servlet.git .
-
-## 2.2. Download link
+# 1. Download sample
 
 You can download the sample from [Downloads](https://github.com/enepomnyaschih/jwsdk-servlet/downloads) page (Button "Download as zip").
 
-## 3. Apache configuration
+Extract the archive into arbitrary folder on your disk.
 
-If you have nice Apache configuration skill, then you must enable PHP and specify document root.
+# 2. Setup jWidget SDK
 
-If previous paragraph is a real mess for you, I'll try to describe it in details. I'm able to configure Apache on Windows only, and here is the instruction:
+You must setup jWidget SDK by instruction [jWidget SDK setup](jWidget-SDK-setup) (only steps 1, 2 and 3).
+
+# 3. Web server configuration
+
+Here is Apache configuration sample.
+
+Configuration goals:
+
+* Enable PHP
+* Set DocumentRoot to `public` folder
+
+The same step by step:
 
 1. Open folder `C:/Program Files/Apache Software Foundation/Apache2.2/conf` (default Apache setup folder)
 1. Open file `httpd.conf` in any text editor (for instance, Notepad++)
-1. Find line `DocumentRoot "some path"` - replace with `DocumentRoot "<path_to_repository>/application/public"`
-1. Find line `<Directory "some path">` - replace with `<Directory "<path_to_repository>/application/public">`
-1. Check that there are lines starting from `PHPIniDir` and `LoadModule php5_module` in configuration file. If not, then most likely you haven't installed PHP yet or did it incorrectly
+1. Find line `DocumentRoot "some path"` - replace with `DocumentRoot "<path_to_repository>/public"`
+1. Find line `<Directory "some path">` - replace with `<Directory "<path_to_repository>/public">`
+1. Check that there are lines starting from `PHPIniDir` and `LoadModule php5_module` in configuration file. If not, then re-install PHP module for Apache
 1. Save file
 1. Click Apache icon in system tray once by left mouse button and select Apache 2.2 -> Restart
 1. Verify configuration in your browser. For instance, file `sample/app.js` must be accessible by link <http://localhost/sample/app.js>
 
-# 4. Build and run
+# 4. Run
 
-Build the project from command line in `jwidget/build` directory.
-
-Run script `debug.bat`/`debug.sh`/`php build.php debug` to build debug version.
-
-Run script `release.bat`/`release.sh`/`php build.php release` to build release version.
-
-Next, try link <http://localhost/> in your browser and you'll see a web page with a form.
+Try link <http://localhost/> in your browser and you'll see a web page with a form.
 
 # 5. Sample description
 
-If you've downloaded the sample via Git, then it is easy to view all its differencies compared to jWidget SDK itself:
+The project is created by template `project_template` in jWidget SDK folder. Let's review all project differences from this template there.
 
-    cd sample
-    git remote add jwsdk git://github.com/enepomnyaschih/jwsdk.git
-    git fetch jwsdk
-    git diff jwsdk/master --name-only
+## 5.1. .gitignore
 
-You'll see all files related to this specific sample. Here is their list:
+HTML fragments in `jwsdk-html` folder will be created instead of fully-functional pages in `public/pages` folder, so let's change ignore-list.
 
-    application/.gitignore
-    application/public/index.php
-    application/public/sample.php
-    application/public/sample/app.js
-    application/public/sample/output.js
-    application/public/sample/output/alert.js
-    application/public/sample/output/console.js
-    application/public/sample/output/document.js
-    application/public/sample/styles.css
-    application/public/thirdparty/jquery-1.7.1.js
-    application/public/thirdparty/jquery-1.7.1.min.js
-    jwidget/.gitignore
-    jwidget/build/config.json
-    jwidget/build/config/packages/sample.json
-    jwidget/build/config/packages/sample/output.json
-    jwidget/build/config/pages/sample.json
-    jwidget/public/.htaccess
-    jwidget/public/jwsdk.js
-    jwidget/public/jwsdk.min.js
+    -/public/pages
+    +/jwsdk_html
 
-Let's review them one by one.
-
-## 5.1. application/.gitignore, jwidget/.gitignore
-
-The entire `application` folder has been created in this sample. It contains our PHP web application. The `jwidget` folder has been left outside just as a thirdparty component for our web application build via command line.
-
-Build output files will be created in `application` folder, that's why we should add them into ignore-list.
-
-**application/.gitignore**
-
-    html
-    public/build
-
-**jwidget/.gitignore, the next lines are removed:**
-
-    public/build
-    public/pages
-
-## 5.2. application/index.php
-
-Home page <http://localhost/>. Redirects user to <http://localhost/sample.php> page. You can do the same via Apache RewriteRule, but this way is a little bit easier for us.
-
-    <!DOCTYPE html>
-    <html lang="en">
-        <head>
-            <meta charset="utf-8" />
-            <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
-            <meta http-equiv="X-UA-Compatible" content="IE=9" />
-            <script type="text/javascript" charset="utf-8">
-                location.href = "/sample.php";
-            </script>
-        </head>
-        <body>
-        </body>
-    </html>
-
-## 5.3. application/sample.php
+## 5.2. public/index.php
 
 Main application page. PHP based HTML template.
 
-Pay attention to `<?php include '../html/sample.html'; ?>` fragment - this is exactly a binding point between PHP and jWidget SDK. All other page appearance is left for developer to change. You are able to parse request parameters here, check authorization, execute database requests etc. Just don't type `<link>` and `<script>` tags explicitly to attach stylesheets and scripts - leave this work for jWidget SDK.
+Pay attention to `<?php include '../jwsdk-html/index.html'; ?>` fragment - this is exactly a binding point between PHP and jWidget SDK. All other page appearance is left for developer to change. You are able to parse request parameters here, check authorization, execute database requests etc. Just don't type `<link>` and `<script>` tags explicitly to attach stylesheets and scripts - leave this work for jWidget SDK.
 
     <!DOCTYPE html>
     <html lang="en">
@@ -130,11 +61,11 @@ Pay attention to `<?php include '../html/sample.html'; ?>` fragment - this is ex
             <meta charset="utf-8" />
             <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
             <title>Sample jWidget SDK based application</title>
-    <?php include '../html/sample.html'; ?>
+    <?php include '../jwsdk-html/index.html'; ?>
         </head>
         <body>
             <pre>
-    Copyright (C) 2012 Egor Nepomnyaschih
+    Copyright (C) 2013 Egor Nepomnyaschih
 
     This program is free software: you can redistribute it and/or modify
     it under the terms of the GNU Lesser General Public License as published by
@@ -172,37 +103,40 @@ Pay attention to `<?php include '../html/sample.html'; ?>` fragment - this is ex
             
             <hr>
             
-            <a href="https://github.com/enepomnyaschih/jwsdk/wiki/Пример-без-первичного-загрузчика">Sample explaination in details</a>
+            <ul>
+            <li><a href="https://github.com/enepomnyaschih/jwsdk/wiki/Sample-with-PHP-bootstrap">Sample explaination in details</a></li>
+            <li><a href="https://github.com/enepomnyaschih/jwsdk/wiki/Пример-с-загрузчиком-PHP">Описание примера в деталях</a></li>
+            </ul>
         </body>
     </html>
 
-## 5.4. Other files in application/public folder
+## 5.3. Other files in "public" folder
 
-Web content, source styles and scripts.
+Web content, project source files.
 
-    application/public/sample/app.js
-    application/public/sample/output.js
-    application/public/sample/output/alert.js
-    application/public/sample/output/console.js
-    application/public/sample/output/document.js
-    application/public/sample/styles.css
-    application/public/thirdparty/jquery-1.7.1.js
-    application/public/thirdparty/jquery-1.7.1.min.js
+    public/sample/app.js
+    public/sample/output.js
+    public/sample/output/alert.js
+    public/sample/output/console.js
+    public/sample/output/document.js
+    public/sample/styles.css
+    public/thirdparty/jquery-1.7.1.js
+    public/thirdparty/jquery-1.7.1.min.js
 
-### 5.4.1. application/public/sample/app.js
+### 5.3.1. public/sample/app.js
 
-This scripts will be attached to page <http://localhost/sample.php>. Application initialization is performed here.
+This script will be attached to a page <http://localhost/>. Application initialization is performed here.
 
     /*
-        "sample" package is dependent on jQuery and "sample/output" packages.
-        Hence they are definitely attached already.
+        "sample" package requires jQuery and "sample/output" packages.
+        That's why they are guaranteed to be defined here.
     */
     
     jQuery(function() {
         /*
-            Since we use application/build/config/templates/sample.html page
-            template, the form for message input exists already, and we just
-            need to show it and bind to "submit" event.
+            Since we use jwsdk-config/templates/sample.html page template,
+            form for message entering exists already, we just need to show it and
+            attach submit handler.
         */
         
         var formEl = jQuery(".message-form");
@@ -221,57 +155,56 @@ This scripts will be attached to page <http://localhost/sample.php>. Application
         jQuery(".message-text").focus();
     });
 
-### 5.4.2. application/public/sample/output.js
+### 5.3.2. public/sample/output.js
 
-This script is present at the very beginning of `sample/output` page and purposed just to define a namespace.
+This script is defined in the very beginning of `sample/output` package and aimed just to define a namespace.
 
     /*
-        We've created a separate file just to define a namespace. But it is
-        fine! jWidget SDK will take care of performance: merge and compress
-        all files together.
+        We created JS file just to define a namespace. But it is fine!
+        jWidget SDK will take care of performance optimization: will merge
+        this source file with other ones and compress them together.
     */
     
     var Output = {};
 
-### 5.4.3. application/public/sample/output/alert.js
+### 5.3.3. public/sample/output/alert.js
 
-First message output strategy.
+First message output way.
 
     /*
-        According to application/build/config/packages/sample/output.json,
-        "Output" namespace is defined already, and we just need to add an
-        element there.
+        According to jwsdk-config/packages/sample/output.json
+        "Output" namespace exists already, so we just add an item here.
     */
     
     Output.alert = function(message) {
         alert(message);
     };
 
-### 5.4.4. application/public/sample/output/console.js
+### 5.3.4. public/sample/output/console.js
 
-Just another message output strategy.
+Second message output way.
 
     Output.console = function(message) {
-        // "console" object doesn't exist in old browsers
+        // In old browsers "console" object doesn't exist
         if (window.console)
             console.log(message);
     }
 
-### 5.4.5. application/public/sample/output/document.js
+### 5.3.5. public/sample/output/document.js
 
-Just another message output strategy.
+Third message output way.
 
     Output.document = function(message) {
         /*
-            Package is dependent on jQuery package, so that is attached already.
+            The package requires jQuery, so it is guaranteed to be attached.
         */
         
         jQuery(document.body).append('<div class="message">' + message + '</div>');
     }
 
-### 5.4.6. application/public/sample/styles.css
+### 5.3.6. public/sample/styles.css
 
-This stylesheet will be attached to page <http://localhost/sample.php>.
+These stylesheet is attached to <http://localhost/> page.
 
     .message
     {
@@ -296,24 +229,23 @@ This stylesheet will be attached to page <http://localhost/sample.php>.
         width: 204px;
     }
 
-### 5.4.7. application/public/thirdparty/jquery-1.7.1.js, application/public/thirdparty/jquery-1.7.1.min.js
+### 5.3.7. public/thirdparty/jquery-1.7.1.js, public/thirdparty/jquery-1.7.1.min.js
 
-Both versions of jQuery file.
+Both jQuery file versions.
 
-## 5.5. jwidget/build/config.json
+## 5.4. jwsdk-config/config.json
 
-This is a file of global jWidget SDK configuration. We've changed the path to document root and HTML-fragments storage path here.
+This is a file of global jWidget SDK configuration. We've changed the HTML-fragments storage path here.
 
-    "publicPath" : "../../application/public",
-    "pagesUrl"   : "../html"
+    "pagesUrl" : "../jwsdk-html"
 
-## 5.6.1. jwidget/build/config/packages/sample.json, jwidget/build/config/packages/sample/output.json
+## 5.5. jwsdk-config/packages/sample.json, jwsdk-config/packages/sample/output.json
 
 Packages configuration.
 
-### 5.6.1. sample.json
+### 5.5.1. sample.json
 
-Main package of page <http://localhost/sample.php>
+Main package of page <http://localhost/index.php>
 
     {
         "requires" : [
@@ -333,17 +265,17 @@ Main package of page <http://localhost/sample.php>
         "thirdparty/jquery.js|auto", // Attach thirdparty/jquery.js in debug build and thirdparty/jquery.min.js
                                      // in release one
         
-        "sample/output"              // Attach package jwidget/build/config/packages/sample/output.json
+        "sample/output"              // Attach package jwsdk-config/packages/sample/output.json
     ]
 
 "resources" array contains the list of resources included into this package. JS and CSS files are listed here.
 
     "resources" : [
-        "sample/styles.css", // Include stylesheet jwidget/public/sample/styles.css
-        "sample/app.js"      // Include script jwidget/public/sample/app.js
+        "sample/styles.css", // Include stylesheet public/sample/styles.css
+        "sample/app.js"      // Include script public/sample/app.js
     ]
 
-### 5.6.2. sample/output.json
+### 5.5.2. sample/output.json
 
 Several application classes are extracted into this package. It is dependent on jQuery as well, but nevertheless jWidget SDK won't attach it to the page twice.
 
@@ -362,11 +294,11 @@ Several application classes are extracted into this package. It is dependent on 
 
 ### More
 
-* [Packages config](jWidget-SDK-0.3-documentation.-Packages-config)
+* [Packages config](jWidget-SDK-0.4-documentation.-Packages-config)
 
-## 5.7. jwidget/build/config/pages/sample.json
+## 5.6. jwsdk-config/pages/index.json
 
-<http://localhost/sample.php> page configuration file.
+<http://localhost/index.php> page configuration file.
 
     {
         "template" : "sources",
@@ -379,39 +311,35 @@ We've selected `sample` root package for this page.
 
 ### More
 
-* [Pages config](jWidget-SDK-0.3-documentation.-Pages-config)
-
-## 5.8. jwidget/public
-
-`jwidget/public` folder is deleted because we've decided to store web content in `application/public` folder.
+* [Pages config](jWidget-SDK-0.4-documentation.-Pages-config)
 
 # 6. What else can we find upon compilation?
 
-All files and folders listed in this paragraph are created automatically during application build. They are included into `application/.gitignore` and `jwidget/.gitignore`.
+All files and folders listed in this paragraph are created automatically during application build. They are included into `application/.gitignore` and `.gitignore`.
 
-## 6.1. jwidget/build/build.log, build/yui.log
+## 6.1. build.log, yui.log
 
 Build logs. All console messages are duplicated into first log. You can find build dates, build progress info and all occured errors. Second log contains errors thrown by YUICompressor. If such error will occur, you'll find a reference to this log in main one.
 
-## 6.2. jwidget/build/temp/buildcache.json
+## 6.2. jwsdk-config/temp/buildcache.json
 
 jWidget SDK stores info about last release build here. It helps jWidget SDK to distinguish packages which weren't changed after last build, so they don't require a rebuild.
 
-## 6.3. jwidget/build/temp/merge
+## 6.3. jwsdk-config/temp/merge
 
 Temporary folder. Intermediate files are created here during release build. Every such file is a union of source files of corresponding package. These files are compressed by YUICompressor upon creation.
 
 ## 6.4. public/build/packages
 
-The compressed scripts and stylesheets of the [package](jWidget-SDK-0.3-documentation.-Packages-config) are created here. You'll find next small files here after release build: `sample.min.css`, `sample.min.js` and `sample/output.min.js`.
+The compressed scripts and stylesheets of the [package](jWidget-SDK-0.4-documentation.-Packages-config) are created here. You'll find next small files here after release build: `sample.min.css`, `sample.min.js` and `sample/output.min.js`.
 
-## 6.5. public/pages
+## 6.5. jwsdk-html
 
-Final destination of compilation process. You'll find output HTML fragments here. Fragment size is dependent on compilation mode. It means that different HTML files will appear here in result of `debug.bat` and `release.bat` run.
+Final destination of compilation process. You'll find output HTML fragments here. Fragment size is dependent on compilation mode. It means that different HTML files will appear here in result of `debug` and `release` run.
 
 ### More
 
-* [Compilation output files](jWidget-SDK-0.3-documentation.-Compilation-output-files)
+* [Compilation output files](jWidget-SDK-0.4-documentation.-Compilation-output-files)
 
 # 7. Conclusion
 

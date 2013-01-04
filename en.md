@@ -52,5 +52,5 @@ _jWidget SDK parses UTF-8 encoded files correctly only._
 * [Compare jWidget SDK architecture with other JavaScript architectures](Compare-jWidget-SDK-architecture-with-other-JavaScript-architectures)
 * [Samples](Samples)
 * [Setup instruction](jWidget-SDK-setup)
-* [Documentation](jWidget-SDK-0.3-documentation)
+* [Documentation](jWidget-SDK-0.4-documentation)
 * [Next versions predictions](Next-versions-predictions)
