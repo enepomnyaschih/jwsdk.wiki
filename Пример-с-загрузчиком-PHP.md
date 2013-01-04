@@ -231,7 +231,7 @@
         width: 204px;
     }
 
-### 5.3.7. public/thirdparty/jquery-1.7.1.js, public/thirdparty/jquery-1.7.1.min.js
+### 5.3.7. public/thirdparty/jquery-1.7.1.js (min.js)
 
 Обе версии файла jQuery.
 
@@ -241,11 +241,11 @@
 
     "pagesUrl" : "../jwsdk-html"
 
-## 5.5. jwsdk-config/packages/sample.json, jwsdk-config/packages/sample/output.json
+## 5.5. jwsdk-config/packages
 
 Конфигурации пакетов.
 
-### 5.5.1. sample.json
+### 5.5.1. jwsdk-config/packages/sample.json
 
 Основной пакет страницы <http://localhost/index.php>
 
@@ -277,7 +277,7 @@
         "sample/app.js"      // Включить файл скриптов public/sample/app.js
     ]
 
-### 5.5.2. sample/output.json
+### 5.5.2. jwsdk-config/packages/sample/output.json
 
 В этот пакет выделены несколько классов приложения. Он тоже зависит от jQuery, но jWidget SDK не станет подключать его к странице примера дважды.
 

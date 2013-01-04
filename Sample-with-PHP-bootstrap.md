@@ -239,11 +239,11 @@ This is a file of global jWidget SDK configuration. We've changed the HTML-fragm
 
     "pagesUrl" : "../jwsdk-html"
 
-## 5.5. jwsdk-config/packages/sample.json, jwsdk-config/packages/sample/output.json
+## 5.5. jwsdk-config/packages
 
 Packages configuration.
 
-### 5.5.1. sample.json
+### 5.5.1. jwsdk-config/packages/sample.json
 
 Main package of page <http://localhost/index.php>
 
@@ -275,7 +275,7 @@ Main package of page <http://localhost/index.php>
         "sample/app.js"      // Include script public/sample/app.js
     ]
 
-### 5.5.2. sample/output.json
+### 5.5.2. jwsdk-config/packages/sample/output.json
 
 Several application classes are extracted into this package. It is dependent on jQuery as well, but nevertheless jWidget SDK won't attach it to the page twice.
 

@@ -25,11 +25,11 @@ Try link <http://localhost/> in your browser and you'll see a web page with a fo
 
 The project is created by template `project_template` in jWidget SDK folder. Let's review all project differences from this template there.
 
-## 4.1. jwsdk-config/packages/sample.json, jwsdk-config/packages/sample/output.json
+## 4.1. jwsdk-config/packages
 
 Package configs.
 
-### 4.1.1. sample.json
+### 4.1.1. jwsdk-config/packages/sample.json
 
 Main package of <http://localhost/> page.
 
@@ -61,7 +61,7 @@ Main package of <http://localhost/> page.
         "sample/app.js"      // Include script file public/sample/app.js
     ]
 
-### 4.1.2. sample/output.json
+### 4.1.2. jwsdk-config/packages/sample/output.json
 
 Several application classes are extracted into this package. It depends on jQuery too, but don't worry - jWidget SDK won't attach in to a page twice.
 
@@ -186,7 +186,7 @@ Also, next special tags are used for selective compilation:
 
 * [Page templates](jWidget-SDK-0.4-documentation.-Page-templates)
 
-## 4.4. Files in public folder
+## 4.4. public
 
 Web content, project source files.
 
