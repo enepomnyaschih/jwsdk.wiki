@@ -15,7 +15,7 @@ Extract the archive into arbitrary folder on your disk.
 
 # 3. Environment variable
 
-Set environment variable JWSDK_HOME to path to jWidget SDK. This folder must contain "build.php" file. Don't type leading slash. Examples:
+Set environment variable `JWSDK_HOME` to path to jWidget SDK. This folder must contain `build.php` file. Don't type leading slash. Examples:
 
 * Windows: `c:\Documents and Settings\user\jwsdk`
 * Unix: `/etc/jwsdk`
