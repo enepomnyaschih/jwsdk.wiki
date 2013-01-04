@@ -2,7 +2,7 @@ This sample is preceded by [jWidget SDK setup instruction without native bootstr
 
 Since this sample requires PHP, its demo-version doesn't exist on GitHub Pages.
 
-[jWidget SDK setupwithout native bootstrap](jWidget-SDK-setup-without-native-bootstrap)
+[jWidget SDK setup without native bootstrap](jWidget-SDK-setup-without-native-bootstrap)
 
 # 1. Prerequisites
 
