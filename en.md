@@ -19,7 +19,7 @@ jWidget SDK capabilities:
 
 jWidget SDK is a PHP-script to be executed from command line. Steps to build jWidget SDK project:
 
-1. Group up JS and CSS files into packages
+1. Group up source files into packages
 1. Define package requirements
 1. Create HTML-templates for your pages (optional)
 1. Configure application pages and attach the packages
@@ -32,7 +32,7 @@ Now, you can build your application via command line.
 
     ./debug.sh
 
-You'll get fully-functional web application in result of debug version building. The application will be based on source JS and CSS files, so you'll be able to debug it.
+You'll get fully-functional web application in result of debug version building. The application will be based on source JS and CSS files, so you'll be able to debug it. Sass/Scss, LESS and Stylus files will be converted to CSS and attached to the pages.
 
 *Release version building*
 
