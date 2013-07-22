@@ -1,6 +1,6 @@
 [<< jWidget SDK 0.4 documentation](jWidget-SDK-0.4-documentation)
 
-It is neccessary to group up JS and CSS files while developing an application based on jWidget SDK. Those groups are named "packages". For example, you can extract all files of some JavaScript-framework into a package. You should extract common files of all pages or a group of pages into single package. Specific files of every page in your application should be extracted into other packages.
+It is neccessary to group up source files while developing an application based on jWidget SDK. Those groups are named "packages". For example, you can extract all files of some JavaScript-framework into a package. You should extract common files of all pages or a group of pages into single package. Specific files of every page in your application should be extracted into other packages.
 
 **Package** is a JS and CSS minification unit of an application. Every package will be converted to a single MIN.JS and single MIN.CSS file in process of release build (if there is at least one JS/CSS file in the package correspondingly). Consider this definition while grouping up your sources.
 
@@ -108,8 +108,12 @@ Array of packages which will be loaded dynamically from the scripts of this pack
 List of resources included into this package. You must enumerate all JS and CSS files of this package relative to document root folder. If the resource is defined with a string, then its type is detected automatically by extension:
 
     "resources" : [
-        "application/styles.css", // attach a stylesheet
-        "application/base.js"     // attach a script
+        "application/styles.css",  // attach a stylesheet
+        "application/base.js",     // attach a script
+        "application/styles.sass", // attach a stylesheet is Sass format
+        "application/styles.scss", // attach a stylesheet is Scss format
+        "application/styles.less", // attach a stylesheet is LESS format
+        "application/styles.styl"  // attach a stylesheet is Stylus format
     ]
 
 If file type can not be detected by an extension, then you can define it explicitly:

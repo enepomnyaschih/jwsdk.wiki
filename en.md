@@ -15,6 +15,7 @@ jWidget SDK capabilities:
 - HTML-fragmenta of attached JS and CSS-files building for dynamic page generation
 - JS and CSS-files' packages static and dynamic loading
 - Browser cache management (file is reloaded after modification)
+- CSS preprocessors support: [Sass/Scss](http://sass-lang.com/), [LESS](http://lesscss.org/), [Stylus](http://learnboost.github.io/stylus/)
 
 jWidget SDK is a PHP-script to be executed from command line. Steps to build jWidget SDK project:
 
@@ -46,6 +47,8 @@ You'll get the same web application in result of release version building. The d
 jWidget SDK fits for development of any web application's client side. jWidget SDK doesn't depend on any foreign libraries and frameworks. jWidget SDK manages your pages' optimization and loading process completely. jWidget SDK splits client and server sides of your application, and it makes team development easier and fun. There is a lot of benefits - start using jWidget SDK right now!
 
 _Project license - LGPL._
+
+_Current version: 0.4.1 (Jul 22, 2013)_
 
 _Please send all comments, suggestions, bug reports in the project and in the documentation to project email - jwidgetproject doggie gmail dot com_
 

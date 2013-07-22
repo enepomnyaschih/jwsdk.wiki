@@ -16,7 +16,8 @@ Default global config file contents:
         "tempPath"      : "temp",
         
         "urlPrefix"     : "/",
-        "dynamicLoader" : false
+        "dynamicLoader" : false,
+        "conversionLog" : false
     }
 
 Global config should not be changed usually. All parameters are required. There is no other parameters. Standard comments like `// ...` and `/* ... */` are allowed to use in global config file.
@@ -135,3 +136,9 @@ Required boolean parameter. Enables/disabled feature of dynamic scripts loading.
 ### More
 
 * [Dynamic scripts loading](jWidget-SDK-0.4-documentation.-Dynamic-scripts-loading)
+
+## conversionLog
+
+    "conversionLog" : false
+
+Required boolean parameter. Enables detailed log for all resource conversions.
