@@ -48,7 +48,7 @@ jWidget SDK fits for development of any web application's client side. jWidget S
 
 _Project license - LGPL._
 
-_Current version: 0.4.2 (Jul 30, 2013)_
+_Current version: 0.4.3 (Aug 20, 2013)_
 
 _Please send all comments, suggestions, bug reports in the project and in the documentation to project email - jwidgetproject doggie gmail dot com_
 
