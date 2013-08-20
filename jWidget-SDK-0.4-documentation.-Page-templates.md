@@ -61,6 +61,8 @@ Developer can create own arbitrary templates. Here is an example of such templat
 jWidget SDK HTML-template is a simple HTML-file containing special tags "${...}". There are multiple kinds of these tags:
 
 * `${sources}` - insert `<link>` and `<script>` tags list to attach all CSS and JS files of this page
+* `${js}` - insert only `<script>` tags list to attach all JS files of this page
+* `${js}` - insert only `<link>` tags list to attach all CSS files of this page
 * `${xxxx}` - insert a variable from [page config](jWidget-SDK-0.4-documentation.-Pages-config)
 * `${+xxxx}` - insert another template
 * `${?xxxx}` - selective insertion tag
@@ -103,6 +105,14 @@ The next fragment can be generated in result of release build:
 
 * [Packages config](jWidget-SDK-0.4-documentation.-Packages-config)
 * [Pages config](jWidget-SDK-0.4-documentation.-Pages-config)
+
+## ${js}
+
+This variable is expanded into list of `<script>` tags to attach all JS files defined in [page config](jWidget-SDK-0.4-documentation.-Pages-config). See `${sources}` for details.
+
+## ${css}
+
+This variable is expanded into list of `<link>` tags to attach all CSS files defined in [page config](jWidget-SDK-0.4-documentation.-Pages-config). See `${sources}` for details.
 
 ## Custom variables ${xxxx}
 
