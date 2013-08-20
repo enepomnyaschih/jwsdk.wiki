@@ -62,7 +62,7 @@ jWidget SDK HTML-template is a simple HTML-file containing special tags "${...}"
 
 * `${sources}` - insert `<link>` and `<script>` tags list to attach all CSS and JS files of this page
 * `${js}` - insert only `<script>` tags list to attach all JS files of this page
-* `${js}` - insert only `<link>` tags list to attach all CSS files of this page
+* `${css}` - insert only `<link>` tags list to attach all CSS files of this page
 * `${xxxx}` - insert a variable from [page config](jWidget-SDK-0.4-documentation.-Pages-config)
 * `${+xxxx}` - insert another template
 * `${?xxxx}` - selective insertion tag
