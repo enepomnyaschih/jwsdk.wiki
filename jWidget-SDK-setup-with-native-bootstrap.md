@@ -36,15 +36,15 @@ You must group up all your JS and CSS files by packages. The algorithm is simple
 
 **Notice:** If external library already has a compressed version, you don't need to create a package for it. Include sources into the package only.
 
-Every package should be saved as file with UTF-8 encoding and `json` extension in a folder or a subfolder of `jwsdk-config/packages`. Package file format is described in article [Packages config](jWidget-SDK-0.4-documentation.-Packages-config).
+Every package should be saved as file with UTF-8 encoding and `json` extension in a folder or a subfolder of `jwsdk-config/packages`. Package file format is described in article [Packages config](jWidget-SDK-0.5-documentation.-Packages-config).
 
 ## 5.4. HTML templates configuration
 
-Every template should be represented as a file with `html` extension in a folder or a subfolder of `jwsdk-config/templates`. See template file format in article [Page templates](jWidget-SDK-0.4-documentation.-Page-templates).
+Every template should be represented as a file with `html` extension in a folder or a subfolder of `jwsdk-config/templates`. See template file format in article [Page templates](jWidget-SDK-0.5-documentation.-Page-templates).
 
 ## 5.5. HTML pages configuration
 
-Every page configuration should be created as file with UTF-8 encoding and `json` extension in a folder or a subfolder of `jwsdk-config/pages`. See config format in article [Pages config](jWidget-SDK-0.4-documentation.-Pages-config).
+Every page configuration should be created as file with UTF-8 encoding and `json` extension in a folder or a subfolder of `jwsdk-config/pages`. See config format in article [Pages config](jWidget-SDK-0.5-documentation.-Pages-config).
 
 # 6. Build and run
 
@@ -56,7 +56,7 @@ Run script `release` to build a release version of application. If an error will
 
 ### More
 
-* [Native bootstrap](jWidget-SDK-0.4-documentation.-Native-bootstrap)
+* [Native bootstrap](jWidget-SDK-0.5-documentation.-Native-bootstrap)
 
 # 7. Commit
 
@@ -66,4 +66,4 @@ Else add the files listed in `.gitignore` file to repository ignore-list manuall
 
 # Next
 
-* [jWidget SDK documentation](jWidget-SDK-0.4-documentation)
+* [jWidget SDK documentation](jWidget-SDK-0.5-documentation)

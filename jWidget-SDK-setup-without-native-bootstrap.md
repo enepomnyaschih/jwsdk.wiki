@@ -8,11 +8,11 @@ This instruction describes jWidget SDK setup in a project, which uses server-sid
 
 ## 5.1. Web content
 
-"Web content" term means arbitrary JS, CSS, PHP-files, images, video and everything else that should be available to access via http(s) protocol. By default, web content folder is `public`. You can find `.htaccess`, `jwsdk.js` and `jwsdk.min.js` files there. Please delete file `.htaccess` (it is neccessary for [native bootstrap](jWidget-SDK-0.4-documentation.-Native-bootstrap) only). Either move all your web content into `public` folder, or open file `jwsdk-config/config.json` and override `publicPath` option value to select another web content folder. In this case, move `public` folder contents to your web content folder.
+"Web content" term means arbitrary JS, CSS, PHP-files, images, video and everything else that should be available to access via http(s) protocol. By default, web content folder is `public`. You can find `.htaccess`, `jwsdk.js` and `jwsdk.min.js` files there. Please delete file `.htaccess` (it is neccessary for [native bootstrap](jWidget-SDK-0.5-documentation.-Native-bootstrap) only). Either move all your web content into `public` folder, or open file `jwsdk-config/config.json` and override `publicPath` option value to select another web content folder. In this case, move `public` folder contents to your web content folder.
 
 ## 5.2. Global configuration
 
-jWidget SDK will be creating HTML fragments for scripts and stylesheets attachment automatically for you. Since you don't want these HTML fragments to be publicly accessible, please change `pagesUrl` option in [global configuration](jWidget-SDK-0.4-documentation.-Global-config) file. For instance, if you would like to locate them in `jwsdk-html` folder, set next value:
+jWidget SDK will be creating HTML fragments for scripts and stylesheets attachment automatically for you. Since you don't want these HTML fragments to be publicly accessible, please change `pagesUrl` option in [global configuration](jWidget-SDK-0.5-documentation.-Global-config) file. For instance, if you would like to locate them in `jwsdk-html` folder, set next value:
 
     "pagesUrl" : "../jwsdk-html"
 
@@ -24,11 +24,11 @@ You must group up all your JS and CSS files by packages. The algorithm is simple
 
 **Notice:** If external library already has a compressed version, you don't need to create a package for it. Include sources into the package only.
 
-Every package should be saved as file with UTF-8 encoding and `json` extension in a folder or a subfolder of `jwsdk-config/packages`. Package file format is described in article [Packages config](jWidget-SDK-0.4-documentation.-Packages-config).
+Every package should be saved as file with UTF-8 encoding and `json` extension in a folder or a subfolder of `jwsdk-config/packages`. Package file format is described in article [Packages config](jWidget-SDK-0.5-documentation.-Packages-config).
 
 ## 5.4. HTML pages configuration
 
-Every page of your application includes an own list of scripts and stylesheets. jWidget SDK builds a corresponding HTML fragment of `<link>` and `<script>` tags for each page to attach all neccessary scripts and stylesheets to the page. Such page configuration should be created as file with UTF-8 encoding and `json` extension in a folder or a subfolder of `jwsdk-config/pages`. See config format in article [Pages config](jWidget-SDK-0.4-documentation.-Pages-config). Since we don't need the fully-functional pages, but only HTML fragments for their inclusion into page, let's select `sources` template for all pages:
+Every page of your application includes an own list of scripts and stylesheets. jWidget SDK builds a corresponding HTML fragment of `<link>` and `<script>` tags for each page to attach all neccessary scripts and stylesheets to the page. Such page configuration should be created as file with UTF-8 encoding and `json` extension in a folder or a subfolder of `jwsdk-config/pages`. See config format in article [Pages config](jWidget-SDK-0.5-documentation.-Pages-config). Since we don't need the fully-functional pages, but only HTML fragments for their inclusion into page, let's select `sources` template for all pages:
 
     "template" : "sources"
 
@@ -68,4 +68,4 @@ We've got only one constraint: PHP developer must build JS explicitly after each
 
 # Next
 
-* [jWidget SDK documentation](jWidget-SDK-0.4-documentation)
+* [jWidget SDK documentation](jWidget-SDK-0.5-documentation)

@@ -48,7 +48,7 @@ jWidget SDK fits for development of any web application's client side. jWidget S
 
 _Project license - LGPL._
 
-_Current version: 0.4.3 (Aug 20, 2013)_
+_Current version: 0.5 (Mar 2, 2014)_
 
 _Please send all comments, suggestions, bug reports in the project and in the documentation to project email - jwidgetproject doggie gmail dot com_
 
@@ -59,5 +59,5 @@ _jWidget SDK parses UTF-8 encoded files correctly only._
 * [Compare jWidget SDK architecture with other JavaScript architectures](Compare-jWidget-SDK-architecture-with-other-JavaScript-architectures)
 * [Samples](Samples)
 * [Setup instruction](jWidget-SDK-setup)
-* [Documentation](jWidget-SDK-0.4-documentation)
+* [Documentation](jWidget-SDK-0.5-documentation)
 * [Next versions predictions](Next-versions-predictions)

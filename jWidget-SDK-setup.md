@@ -1,4 +1,4 @@
-jWidget SDK 0.4 setup instruction.
+jWidget SDK 0.5 setup instruction.
 
 # 1. Prerequisites
 
@@ -25,7 +25,7 @@ Set environment variable `JWSDK_HOME` to path to jWidget SDK. This folder must c
 Open jWidget SDK folder and copy contents of `project_template` folder into your project repository. Folder contents:
 
 * Folder `jwsdk-config` contains jWidget SDK base configuration files
-* Folder `public` is considered web server DocumentRoot. If DocumentRoot of your project is already set to another folder, then copy contents of `public` folder there or override `publicPath` option in [global configuration](jWidget-SDK-0.4-documentation.-Global-config) file `jwsdk-config/config.json`. If `.htaccess` file exists already, then resolve this conflict later
+* Folder `public` is considered web server DocumentRoot. If DocumentRoot of your project is already set to another folder, then copy contents of `public` folder there or override `publicPath` option in [global configuration](jWidget-SDK-0.5-documentation.-Global-config) file `jwsdk-config/config.json`. If `.htaccess` file exists already, then resolve this conflict later
 * File `.gitignore` contains list of temporary files/folders paths, that will be created in process of jWidget SDK project build. These files and folders are recommended to add into repository ignore-list. If `.gitignore` file exists already in repository root, then just merge them together
 * Simple single-line scripts `debug.bat`, `debug.sh`, `release.bat` and `release.sh` for debug and release build of the project in various environments
 
