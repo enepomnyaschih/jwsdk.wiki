@@ -9,7 +9,3 @@
 * [Dynamic scripts loading](jWidget-SDK-0.4-documentation.-Dynamic-scripts-loading)
 * [Compilation output files](jWidget-SDK-0.4-documentation.-Compilation-output-files)
 * [JavaScript API](jWidget-SDK-0.4-documentation.-JavaScript-API)
-
-Earlier jWidget SDK versions documentation:
-
-* [jWidget SDK 0.3 documentation](jWidget-SDK-0.3-documentation)

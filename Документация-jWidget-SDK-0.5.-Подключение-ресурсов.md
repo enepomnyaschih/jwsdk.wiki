@@ -250,7 +250,7 @@ HTML-ресурс.
 
 ### jw.html
 
-HTML-шаблон компонента [`JW.UI.Component`](https://github.com/enepomnyaschih/jwui/wiki/JW.UI.Component), совместимый с фреймворком [jWidget UI](https://github.com/enepomnyaschih/jwui/wiki).
+HTML-шаблон компонента [`JW.UI.Component`](http://enepomnyaschih.github.io/jwidget/index.html#!/api/JW.UI.Component), совместимый с фреймворком [jWidget UI](http://enepomnyaschih.github.io/jwidget/index.html#!/guide/ruhome).
 
 **Подключение строкой**
 
@@ -276,8 +276,3 @@ HTML-шаблон компонента [`JW.UI.Component`](https://github.com/en
 **Результат компиляции build/resources/resource.jw.html.js**
 
     JW.UI.template(<имя_компонента>, { <имя_шаблона>: '<div class="myapp-component"><a href="#" class="myapp-component-hello">Click me!</a></div>' });
-
-### Подробнее
-
-* [Конфигурация пакетов](Документация-jWidget-SDK-0.5.-Конфигурация-пакетов)
-* [Выходные файлы компиляции](Документация-jWidget-SDK-0.5.-Выходные-файлы-компиляции)

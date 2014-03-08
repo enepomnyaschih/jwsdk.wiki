@@ -16,9 +16,9 @@ I fill like the developers of this projects are aiming correct target. In my opi
 
 *** 3. Implement smart JS and CSS attachment in PHP/JSP
 
-I don't know any popular implementations of this approach, but I guess that the approach itself is very popular. I observed its usage on several projects, and found out that every project implemented its own engine for JS and CSS attachment. The idea is to call a function like "addJs(url)" instead of straightforward "script" tag output. The command will output "script" tag with correct URL and timestamp. More complex implementations will offer "addJsList(listName)" function to attach a range of the scripts. These scripts are attached as is in debug version, but release version attempts to find a MIN.JS-file which contains these scripts merged and compressed. Even more implementations provide "addHtmlTemplate" function and so on.
+Assetic is a sample of such library [[https://github.com/kriswallsmith/assetic]]. In PHP code, you register paths to JS and CSS files instead of printing `script` tag, and later we can output all the tags in PHTML template. The library can output the file timestamps, merge and compress the files.
 
-This approach resolves all issues but has several disadvantages. First, I don't know any popular frameworks which implement this approach. If they are, then they are bound with a single technology only: PHP, Java or ASP.Net. It is impossible to implement a universal framework in this approach. Second, this will work pretty slowly, because this is dynamic HTML generation, and it can not be cached by browser. Third, we must compress JS-lists manually.
+This approach resolves all issues but has several disadvantages. First, it depends on the selected platform. For example, Assetic works for PHP only. Second, this will work pretty slowly, because this is dynamic HTML generation, and it can not be cached by browser. Third, forget about dynamic script loading. Fourth, client-side and server-side are bound closely, so JS developer must have at least basic knowledge of PHP architecture in the project.
 
 ** Problem solution with jWidget SDK
 
@@ -36,26 +36,27 @@ Ideally, the entire client must be implemented in JavaScript, server must provid
 
 - + Allows
 - - Denies
-- ? Allows particularly or depends on specific implementation
+- ? May be in future
 
-|Approach|Dynamic script loading|Sencha SDK|PHP/JSP-template|jWidget SDK|
+|Approach|Dynamic script loading|Sencha SDK|Assetic|jWidget SDK|
 |------+------------------------------+----------+---------------+-----------|
 |Universalism| + | + | - | + |
-|Debug and release modes| - | + | ? | + |
-|JS/CSS grouping by packages| - | - | ? | + |
+|Debug and release modes| - | + | + | + |
+|JS/CSS grouping by packages| - | - | + | + |
 |HTML caching| + | + | - | + |
-|JS/CSS caching| + | ? | + | + |
+|JS/CSS caching| + | +* | + | + |
 |Cache management| - | - | + | + |
 |JS/CSS framework independency| - | - | + | + |
 |Client and server independency| + | + | - | + |
-|JavaScript file dependencies| + | + | ? | - [[https://github.com/enepomnyaschih/jwsdk/wiki/Next-versions-predictions][(pending)]] |
-|Package dependencies| - | - | ? | + |
-|JS/CSS meta tags support| - | + | ? | - [[https://github.com/enepomnyaschih/jwsdk/wiki/Next-versions-predictions][(pending)]]|
-|JSON/HTML/TXT resources attachment| + | - | ? | + |
+|JavaScript file dependencies| + | + | - | - |
+|Package dependencies| - | - | - | + |
+|JS/CSS meta tags support| - | + | - | ? |
+|JSON/HTML/TXT resources attachment| + | - | - | + |
+|CSS Data URI embedding support| - | - | + | + |
+
+- +* Sencha SDK compiles everything into one big JS and one big CSS file. Hence, a single page will cache nicely, but common parts of different pages won't.
 
 * What's next:
 
-- [[https://github.com/enepomnyaschih/jwsdk/wiki/Samples][Samples]]
 - [[https://github.com/enepomnyaschih/jwsdk/wiki/jWidget-SDK-setup][Setup instruction]]
 - [[https://github.com/enepomnyaschih/jwsdk/wiki/jWidget-SDK-0.5-documentation][Documentation]]
-- [[https://github.com/enepomnyaschih/jwsdk/wiki/Next-versions-predictions][Next versions predictions]]
