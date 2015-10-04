@@ -1,4 +1,4 @@
-﻿[<< jWidget SDK 0.5 documentation](jWidget-SDK-0.5-documentation)
+﻿[<< jWidget SDK documentation](jWidget-SDK-documentation)
 
 jWidget SDK supports a feature of resources (text, JSON, HTML-templates) extraction into separate files.
 
@@ -11,15 +11,15 @@ Let you develop a JS-component which is rendered by HTML-template using jQuery:
     MyApp.Component = function(renderTo)
     {
         var el = jQuery(MyApp.Component.template);
-        
+
         el.find(".myapp-component-hello").click(function(event) {
             event.preventDefault();
             alert("Hello world!");
         });
-        
+
         jQuery(renderTo).append(el);
     }
-    
+
     MyApp.Component.template =
         '<div class="myapp-component">' +
             '<a href="#" class="myapp-component-hello">Click me!</a>' +
@@ -31,7 +31,7 @@ Let you develop a JS-component which is rendered by HTML-template using jQuery:
     {
         MyApp.Component("body");
     }
-    
+
     jQuery(main);
 
 Please notice that variable `MyApp.Component.template` is just a string which contains HTML markup. But we must split this string into multiple parts, quote them up and join by concatenation just to follow JavaScript syntax. This is extremely abusing, especially if template is large. I bet you desire to extract this HTML-template into separate HTML-file, like this:
@@ -63,7 +63,7 @@ We must load this HTML-file with AJAX. But it is abusing, because we can not ini
             }
         });
     }
-    
+
     jQuery(main);
 
 The issues start as soon as number of templates will grow. You'll need to send multiple jQuery.ajax requests to load templates asynchronously, and check pending templates count in `success` handlers. Moreover, if a request has failed, you need to stop loading of remaining templates and show error message.
@@ -122,7 +122,7 @@ Now we don't need any kind of AJAX loader, and our HTML resource file is loaded 
 
 ### Resource attachment instruction
 
-All resources are defined in `resources` list of [package config](jWidget-SDK-0.5-documentation.-Packages-config) file.
+All resources are defined in `resources` list of [package config](jWidget-SDK-documentation.-Packages-config) file.
 
 If resource type corresponds to file extension, you can define it by a single string:
 

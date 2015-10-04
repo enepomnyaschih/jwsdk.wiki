@@ -1,4 +1,4 @@
-jWidget SDK 0.5 setup instruction.
+jWidget SDK setup instruction.
 
 # 1. Prerequisites
 
@@ -28,4 +28,4 @@ Open `templates` folder and copy one of four templates into your project:
 
 # What's next:
 
-* [Documentation](jWidget-SDK-0.5-documentation)
+* [Documentation](jWidget-SDK-documentation)

@@ -1,36 +1,44 @@
 ** Existing solutions
 
-At this point, there are three ways to structurize your JavaScript.
+At this point, there are multiple ways to structurize your JavaScript. Here're some of them.
 
-*** 1. Try dynamic JavaScript loading
+*** 1. Client-side solutions, RequireJS
 
-I mean the engines like this [[https://github.com/gaperton/include.js]]. The idea is to decorate your JS-code special way to define all required JS-files and resources to make this JS-file work correctly.
+The idea is to decorate your JS-code special way to define all required JS-files and resources to make this JS-file work correctly.
 
-The problem of JS-files attachment is resolved particularly, since we have an "include" syntax. Also, we have a way to extract all HTML-templates into separate files. Nevertheless I don't see a way to fix browser cache problem, and also code compression will be really painful issue. Moreover, we are forced to decorate our code correcly, inserting special declarations in file beginning and pushing your code inside special functions. And the most important: dynamic loading will slow down your application loading sensitively on initialization.
+The problem of JS-files attachment is resolved particularly, since we have a "require" syntax. Also, we have a way to extract all HTML-templates into separate files. Nevertheless I don't see a way to fix browser cache problem, and also code compression will be really painful issue. Moreover, we are forced to decorate our code correcly, inserting special declarations in file beginning and pushing your code inside special functions. And the most important: dynamic loading will slow down your application loading significantly on initialization.
 
-*** 2. Try Sencha SDK
+*** 2. Sencha Cmd
 
 I'm talking about this project [[http://www.sencha.com/products/sdk-tools]]. This is an evolution of dynamic script loading idea. Your code is loaded dynamically in debug version. You must run a special compiler to deploy a release version of your application. The compiler will compress all JS-files and will perform other magical optimizations to create a single HTML-file which will have all scripts attached statically. We'll get a very compact and quick version of application in result.
 
-I fill like the developers of this projects are aiming correct target. In my opinion, this approach is optimal. If implemented correctly, it will fix all issus. Nevertheless I could find several disadvantages in this specific implementation (Sencha SDK) of this approach. First, it is impossible to extract resources into separate files: includes' tree is restricted by JS-files only. Second, release compilation doesn't append timestamps to the attachment URLs, so browser cache problems are expected. Third, SDK combines all JS files into one heap and compress to a common app-all.js files. That's bad if you have multiple pages in your project - the common code will be copied into every app-all.js files, so every page will be loaded from scratch, although common scripts could be cached on previous page. Fourth, this implementation is closely bound with ExtJS: you must decorate your JS-files correctly by ExtJS specification to make things work.
+I fill like the developers of this projects are aiming correct target. In my opinion, this approach is optimal. If implemented correctly, it will fix all issus. Nevertheless I could find several disadvantages in this specific implementation (Sencha Cmd) of this approach. First, it is impossible to extract resources into separate files: includes' tree is restricted by JS-files only. Second, release compilation doesn't append timestamps to the attachment URLs, so browser cache problems are expected. Third, cmd combines all JS files into one heap and compress to a common app-all.js files. That's bad if you have multiple pages in your project - the common code will be copied into every app-all.js files, so every page will be loaded from scratch, although common scripts could be cached on previous page. Fourth, this implementation is closely bound with ExtJS: you must decorate your JS-files correctly by ExtJS specification to make things work.
 
-*** 3. Implement smart JS and CSS attachment in PHP/JSP
+*** 3. Other server-side solutions
 
-Assetic is a sample of such library [[https://github.com/kriswallsmith/assetic]]. In PHP code, you register paths to JS and CSS files instead of printing `script` tag, and later we can output all the tags in PHTML template. The library can output the file timestamps, merge and compress the files.
+For example, Assetic [[https://github.com/kriswallsmith/assetic]]. In PHP code, you register paths to JS and CSS files instead of printing `script` tag, and later we can output all the tags in PHTML template. The library can output the file timestamps, merge and compress the files.
 
 This approach resolves all issues but has several disadvantages. First, it depends on the selected platform. For example, Assetic works for PHP only. Second, this will work pretty slowly, because this is dynamic HTML generation, and it can not be cached by browser. Third, forget about dynamic script loading. Fourth, client-side and server-side are bound closely, so JS developer must have at least basic knowledge of PHP architecture in the project.
 
-** Problem solution with jWidget SDK
+*** 4. GruntJS, Gulp
 
-I decided to find own approach to resolve JS building problem. I tried to take the best sides of all existing approaches and get something simple, but very effective, universal and flexible. Here I created jWidget SDK.
+These tools are pretty cool, but they have their major downsides too. In particular:
 
-SDK is a PHP-script, which builds JavaScript-application based on several rules. It completes next tasks:
+- Hard to configure
+- Rely on plugins. Out of the box, do nothing. Plugin search is annoying
+- Plugins don't interact to each other, which causes significant performance issues
 
-First, JS-files are merged by groups and compressed, so we'll get a small number of MIN.JS-files in output.
-Second, HTML-files are created by templates. The create files have all neccessary JS and CSS files in their "<head>" section, and attachments have correct timestamps appended.
-SDK can be executed in two modes. Debug mode completes only second task: links page HTML-files. Release mode completes both tasks, so we'll find compressed MIN.JS-files and linked HTML-files after build.
+** Why jWidget SDK?
 
-Ideally, the entire client must be implemented in JavaScript, server must provide a web service to return neccessary data, and they interact via AJAX-requests. Many web-developers (for example, ExtJS masters) are convinced that this approach provides an optimal flexibility and convenience of project development. The SDK offers an ".htaccess" file for such projects, which provides a convenient bootstrap. But you can use SDK on other projects, for instance, as a [[https://github.com/enepomnyaschih/jwsdk/wiki/jWidget-SDK-setup-without-native-bootstrap][convenient code compressor]].
+I've decided to find own approach to resolve JS building problem. I've tried to take the best traits of all existing approaches and create something simple, but at the same time something very efficient and flexible. I've created jWidget SDK.
+
+jWidget SDK is a PHP-script, which builds JavaScript-application based on several rules. It completes next tasks:
+
+First, JS-files are merged to package files and are compressed, so we get a small number of min.js files in output.
+Second, HTML-files are created by templates. The created files have all the neccessary JS and CSS files attached, and attachments have correct timestamps appended.
+The SDK can be executed in two modes. Debug mode completes only second task: links page HTML-files. Release mode completes both tasks, so we find compressed min.js files and linked HTML-files after build.
+
+Ideally, the entire client must be implemented in JavaScript, server must provide a web service to return neccessary data, and they interact via AJAX-requests. Many Web-developers are convinced that this approach provides an optimal flexibility and convenience of project development. The SDK offers an ".htaccess" file for such projects, which provides a convenient bootstrap. But you can use the SDK at other projects, for instance, as a [[https://github.com/enepomnyaschih/jwsdk/wiki/jWidget-SDK-setup-without-native-bootstrap][convenient code compressor]].
 
 ** Comparison grid
 
@@ -38,23 +46,23 @@ Ideally, the entire client must be implemented in JavaScript, server must provid
 - - Denies
 - ? May be in future
 
-|Approach|Dynamic script loading|Sencha SDK|Assetic|jWidget SDK|
+|Approach|RequrieJS|Sencha SDK|Assetic|GruntJS, Gulp|jWidget SDK|
 |------+------------------------------+----------+---------------+-----------|
-|Universalism| + | + | - | + |
-|Debug and release modes| - | + | + | + |
-|JS/CSS grouping by packages| - | - | + | + |
-|HTML caching| + | + | - | + |
-|JS/CSS caching| + | +* | + | + |
-|Cache management| - | - | + | + |
-|JS/CSS framework independency| - | - | + | + |
-|Client and server independency| + | + | - | + |
-|JavaScript file dependencies| + | + | - | - |
-|Package dependencies| - | - | - | + |
-|JS/CSS meta tags support| - | + | - | ? |
-|JSON/HTML/TXT resources attachment| + | - | - | + |
-|CSS Data URI embedding support| - | - | + | + |
+|Flexibility| + | + | - | + | + |
+|Debug and release modes| - | + | + | - | + |
+|JS/CSS grouping by packages| - | - | + | - | + |
+|HTML caching| + | + | - | + | + |
+|JS/CSS caching| + | +* | + | - | + |
+|Cache management| - | - | + | - | + |
+|JS/CSS framework independency| - | - | + | - | + |
+|Server-side framework independency| + | + | - | + | + |
+|JavaScript file dependencies| + | + | - | + | - |
+|Package dependencies| - | - | - | - | + |
+|JS/CSS meta tags support| - | + | - | - | + |
+|JSON/HTML/TXT resources attachment| + | - | - | + | + |
+|CSS Data URI embedding support| - | - | + | - | + |
 
-- +* Sencha SDK compiles everything into one big JS and one big CSS file. Hence, a single page will cache nicely, but common parts of different pages won't.
+- +* Sencha SDK compiles everything into one big JS and one big CSS file. Hence, a single page will be cached nicely, but common parts of different pages won't.
 
 * What's next:
 

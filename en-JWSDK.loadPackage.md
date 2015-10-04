@@ -1,4 +1,4 @@
-﻿[<< JavaScript API](jWidget-SDK-0.5-documentation.-JavaScript-API)
+﻿[<< JavaScript API](jWidget-SDK-documentation.-Dynamic-scripts-loading)
 
 **Function** `JWSDK.loadPackage`(`packageName`:`String`, `success`:`Function`, `error`:`Function`, `scope`:`Object`)
 
@@ -8,7 +8,7 @@ Starts package dynamic loading. Possible values:
 * Path to JS or CSS file relative to document root folder, for instance, `thirdparty/jquery.js`
 * Path to JS or CSS file relative to document root folder with selective attachment considering build mode, for instance, `thirdparty/jquery.js|auto`
 
-See section [Packages config](jWidget-SDK-0.5-documentation.-Packages-config) to find more info about packages attachment notation.
+See section [Packages config](jWidget-SDK-documentation.-Packages-config) to find more info about packages attachment notation.
 
 Loaded package must be registered in current package config ("current" is the package containing script which triggers dynamic loading). Package is registered by its inclusion into `loaders` list of package config:
 

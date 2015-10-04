@@ -1,8 +1,8 @@
-[<< jWidget SDK 0.5 documentation](jWidget-SDK-0.5-documentation)
+[<< jWidget SDK documentation](jWidget-SDK-documentation)
 
 jWidget SDK provides a capability to load JavaScript and CSS dynamically. This capability allows to optimize web application performance much better. For example, let our page attach some scripts statically on initial loading - the scripts neccessary to initialize the general part of application (core). As soon as user makes some action, for instance, clicked button to open a dialog/menu/panel, we'll load corresponding user interface dinamically. In other words, let our scripts and stylesheets to load on demand.
 
-To make this possible, jWidget SDK provides a simple API for packages loading right from JavaScript code. To make this API available, you must set parameter `dynamicLoader` to `true` in [global config file](jWidget-SDK-0.5-documentation.-Global-config) `jwsdk-config/config.json`. After that jWidget SDK will generate special header JS files for all packages in process of application build. Those files will contain metainfo about dynamic loading of corresponding packages. Also file `jwsdk.js`/`jwsdk.min.js` will be attached to all application pages. This file is located in document root folder and implements dynamic script loading API.
+To make this possible, jWidget SDK provides a simple API for packages loading right from JavaScript code. To make this API available, you must set parameter `dynamicLoader` to `true` in [global config file](jWidget-SDK-documentation.-Global-config) `jwsdk-config/config.json`. After that jWidget SDK will generate special header JS files for all packages in process of application build. Those files will contain metainfo about dynamic loading of corresponding packages. Also file `jwsdk.js`/`jwsdk.min.js` will be attached to all application pages. This file is located in document root folder and implements dynamic script loading API.
 
 **Note:** `true` value in `dynamicLoader` parameter increases physical size of all packages and pages.
 
@@ -20,7 +20,7 @@ Let one of scripts in `dependent` package wants to load `dynamic` package dynami
         ...
     }
 
-If you would like to load some third party library like jQuery dynamically, you must write a full path to it there (see paragraph `loaders` in article [Packages config](jWidget-SDK-0.5-documentation.-Packages-config)):
+If you would like to load some third party library like jQuery dynamically, you must write a full path to it there (see paragraph `loaders` in article [Packages config](jWidget-SDK-documentation.-Packages-config)):
 
     {
         ...

@@ -1,4 +1,4 @@
-﻿[<< JavaScript API 0.5](Документация-jWidget-SDK-0.5.-JavaScript-API)
+﻿[<< JavaScript API](jWidget-SDK-documentation.-Dynamic-scripts-loading)
 
 **Function** `JWSDK.getTimestamp`(`resourceName`:`String`):`Integer`
 
