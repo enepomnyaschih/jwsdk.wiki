@@ -23,11 +23,13 @@ jWidget SDK is a PHP CLI script. jWidget SDK project configuration steps:
 
 Now, you can build your application via command line.
 
-    jwsdk <mode> <path_to_config.json>
+    jwsdk
 
-In "debug" mode, you get a fully-functional Web application. The application is based on source JS and CSS files, so you are able to debug it. Sass/Scss, LESS and Stylus files are converted to CSS and attached to the pages.
+This is debug build. In debug mode, you get a fully-functional Web application. The application is based on source JS and CSS files, so you are able to debug it. Sass/Scss, LESS and Stylus files are converted to CSS and attached to the pages.
 
-In "release" mode, you get the same Web application. The difference is that your application is based on the merged and compressed JS and CSS files, so the application experiences the best loading and running performance.
+	jwsdk release
+
+In release mode, you get the same Web application. The difference is that your application is based on the merged and compressed JS and CSS files, so the application experiences the best loading and running performance.
 
 ----
 
