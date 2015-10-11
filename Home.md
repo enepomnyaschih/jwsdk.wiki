@@ -35,7 +35,7 @@ jWidget SDK is good enough for development of any Web application. jWidget SDK d
 
 _Project license - LGPL._
 
-_Current version: 0.6.1 (Oct 4, 2015)_
+_Current version: 0.7 (Oct 11, 2015)_
 
 _Please send all comments, suggestions, bug reports in the project and in the documentation to - enepomnyaschih@gmail.com_
 

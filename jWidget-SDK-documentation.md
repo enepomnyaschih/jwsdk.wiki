@@ -12,4 +12,5 @@ Advanced:
 * [Page templates](jWidget-SDK-documentation.-Page-templates)
 * [Resources attachment](jWidget-SDK-documentation.-Resources-attachment)
 * [Dynamic scripts loading](jWidget-SDK-documentation.-Dynamic-scripts-loading)
+* [JS preprocessing](jWidget-SDK-documentation.-JS-preprocessing)
 * [JS obfuscation](jWidget-SDK-documentation.-JS-obfuscation)
