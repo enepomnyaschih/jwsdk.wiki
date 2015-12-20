@@ -113,6 +113,10 @@ If file type can not be detected by an extension, then you can define it explici
         }
     ]
 
+LESS and Stylus files will automatically have public folder in their include paths:
+
+    @import "common"; // includes public/common.less
+
 In addition to JS and CSS-files, there is support for JSON, TXT and HTML-files, which are converted to JS for [static attachment](jWidget-SDK-documentation.-Resources-attachment).
 
 ## timestamps
